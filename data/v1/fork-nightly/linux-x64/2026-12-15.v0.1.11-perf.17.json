@@ -1,0 +1,6842 @@
+{
+  "schema": "t3cp/record/1",
+  "record_id": "2026-12-15.linux-x64.fork",
+  "kind": "fork",
+  "release": {
+    "tag": "v0.1.11-perf.17",
+    "sha": "7626b6552029950062ac3e74538a4a2ccb62beb3",
+    "date": "2026-11-23",
+    "version": "0.1.11-perf.17",
+    "archive": {
+      "name": "t3-0.1.11-perf.17-linux-x64.tar.gz",
+      "sha256": "c3154cad63da1cdbd57ec0c1e71ee55ee77010102e753319f0e2809642a6c975",
+      "bytes": 232630361
+    },
+    "binary_sha256": "b3bbb8c28b12f2d2a46ab8168cf581a63909b4e6f87ae3b6c05042665a0e75f9",
+    "build": {
+      "source_repo": "github.com/navidnadali/t3code",
+      "script_sha256": "85f56d75ecccbab5ef6428d54aac070b1d2dd0c2de519c3f75fb30d684451f51"
+    }
+  },
+  "base": {
+    "tag": "v0.1.12-nightly.20261123.5138",
+    "date": "2026-11-23",
+    "sha": "1bc44f2732ce0a24c0608626d59409f1a0893db4"
+  },
+  "paired_nightly": {
+    "tag": "v0.1.17-nightly.20261215.6288",
+    "date": "2026-12-15"
+  },
+  "platform": {
+    "id": "linux-x64",
+    "machine": "n2d-standard-16",
+    "cpu_model": "AMD EPYC 7B13",
+    "cores": 16,
+    "memory_gib": 62.8,
+    "os": "Debian 13",
+    "kernel": "6.12.117+deb13-cloud-amd64",
+    "provisioning": "spot",
+    "runtime_node": "26.13.1"
+  },
+  "harness": {
+    "version": "t3cp-harness/2.0.2",
+    "sha": "f6dbba49a65393a52cc68c68c62746c3bcc92748",
+    "files_sha256": "a8298f52690de025cc1f5eb10f9fc296c3b7e7714d213c7d8f4f7a353b92b322",
+    "driver_sha256": "6db17895892e63d6f61ad1167a29bdbf56e71c2cb9982284c81aa3eeda62f8f4",
+    "fakes_sha256": "6af7d8b66b0338a283962645f3172629faa58f7863eecd66e8544a5accd8b07e",
+    "preload_sha256": "4261b69544fc9c77ab99ca6dac70b0eebe552f85f3da681e9ba744bbb4aaa4ec"
+  },
+  "fixture": {
+    "id": "large-76",
+    "sha256": "3d253972d0f96731f1caf32fbe26b34264adbfd87880ca3fbedee91d7e5c6fff",
+    "bytes": 26917883904,
+    "migration": 76,
+    "recipe_sha256": null
+  },
+  "workload": {
+    "profile": "real3",
+    "suite": "ladder-1",
+    "warmup_s": 60,
+    "window_s": 300,
+    "levels": [
+      1,
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "empty_cell": true,
+    "attempts_per_level": 3,
+    "seed": "1",
+    "now": "2026-12-16T00:00:00Z",
+    "cells": {
+      "1": {
+        "sessions": 1,
+        "subscribers": 1,
+        "pollers": 0,
+        "turn_gap_s": 5,
+        "switch_interval_s": 30,
+        "poll_interval_s": 1,
+        "mode": "mixed",
+        "fixture": "era"
+      },
+      "50": {
+        "sessions": 50,
+        "subscribers": 3,
+        "pollers": 13,
+        "turn_gap_s": 60,
+        "switch_interval_s": 300,
+        "poll_interval_s": 100,
+        "mode": "mixed",
+        "fixture": "era"
+      },
+      "100": {
+        "sessions": 100,
+        "subscribers": 3,
+        "pollers": 25,
+        "turn_gap_s": 60,
+        "switch_interval_s": 300,
+        "poll_interval_s": 100,
+        "mode": "mixed",
+        "fixture": "era"
+      },
+      "150": {
+        "sessions": 150,
+        "subscribers": 3,
+        "pollers": 38,
+        "turn_gap_s": 60,
+        "switch_interval_s": 300,
+        "poll_interval_s": 100,
+        "mode": "mixed",
+        "fixture": "era"
+      },
+      "200": {
+        "sessions": 200,
+        "subscribers": 3,
+        "pollers": 50,
+        "turn_gap_s": 60,
+        "switch_interval_s": 300,
+        "poll_interval_s": 100,
+        "mode": "mixed",
+        "fixture": "era"
+      },
+      "250": {
+        "sessions": 250,
+        "subscribers": 3,
+        "pollers": 63,
+        "turn_gap_s": 60,
+        "switch_interval_s": 300,
+        "poll_interval_s": 100,
+        "mode": "mixed",
+        "fixture": "era"
+      },
+      "1e": {
+        "sessions": 1,
+        "subscribers": 1,
+        "pollers": 0,
+        "turn_gap_s": 5,
+        "switch_interval_s": 30,
+        "poll_interval_s": 1,
+        "mode": "fresh",
+        "fixture": "none"
+      }
+    }
+  },
+  "era": {
+    "has": [
+      "effect_queue_wait",
+      "lock_wait",
+      "gauges",
+      "run_metrics",
+      "commit_batch"
+    ],
+    "missing": []
+  },
+  "cells": {
+    "1": {
+      "attempts": [
+        {
+          "n": 1,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T06:16:21Z",
+          "cycle_s": 429.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 1,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.063,
+            "p95_ratio": 0.898,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 2,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T07:05:36Z",
+          "cycle_s": 393,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 1,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.063,
+            "p95_ratio": 0.898,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 3,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T07:54:12Z",
+          "cycle_s": 395.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 1,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.063,
+            "p95_ratio": 0.898,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        }
+      ],
+      "valid": 3,
+      "total": 3,
+      "saturated": false,
+      "agents_total": 1,
+      "metrics": {
+        "turns_completed": {
+          "median": 25,
+          "min": 25,
+          "max": 25,
+          "n": 3,
+          "values": [
+            25,
+            25,
+            25
+          ]
+        },
+        "agents_served": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 3,
+          "values": [
+            1,
+            1,
+            1
+          ]
+        },
+        "turn_p50_ms": {
+          "median": 7029.6,
+          "min": 7024.5,
+          "max": 7033.1,
+          "n": 3,
+          "values": [
+            7029.6,
+            7024.5,
+            7033.1
+          ]
+        },
+        "turn_p95_ms": {
+          "median": 7065.5,
+          "min": 7054.7,
+          "max": 7074.2,
+          "n": 3,
+          "values": [
+            7054.7,
+            7065.5,
+            7074.2
+          ]
+        },
+        "dispatch_p50_ms": {
+          "median": 35.215,
+          "min": 34.696,
+          "max": 35.409,
+          "n": 3,
+          "values": [
+            34.696,
+            35.215,
+            35.409
+          ]
+        },
+        "dispatch_p95_ms": {
+          "median": 42.313,
+          "min": 39.282,
+          "max": 62.167,
+          "n": 3,
+          "values": [
+            62.167,
+            42.313,
+            39.282
+          ]
+        },
+        "first_item_p50_ms": {
+          "median": 1772.2,
+          "min": 1761.7,
+          "max": 1782.2,
+          "n": 3,
+          "values": [
+            1761.7,
+            1782.2,
+            1772.2
+          ]
+        },
+        "push_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "switch_open_p50_ms": {
+          "median": 40.531,
+          "min": 39.752,
+          "max": 41.37,
+          "n": 3,
+          "values": [
+            41.37,
+            39.752,
+            40.531
+          ]
+        },
+        "switch_sync_p95_ms": {
+          "median": 4.177,
+          "min": 3.935,
+          "max": 5.282,
+          "n": 3,
+          "values": [
+            4.177,
+            3.935,
+            5.282
+          ]
+        },
+        "shell_sync_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "poll_thread_read_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "poll_project_list_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "poll_http_bounded_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "session_mcp_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "thread_events_per_s": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "shell_events_per_s": {
+          "median": 0.503,
+          "min": 0.503,
+          "max": 0.503,
+          "n": 3,
+          "values": [
+            0.503,
+            0.503,
+            0.503
+          ]
+        },
+        "client_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "client_unfinished": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_pct": {
+          "median": 3.49,
+          "min": 3.41,
+          "max": 3.5,
+          "n": 3,
+          "values": [
+            3.41,
+            3.49,
+            3.5
+          ]
+        },
+        "main_user_pct": {
+          "median": 3.197,
+          "min": 3.07,
+          "max": 3.197,
+          "n": 3,
+          "values": [
+            3.07,
+            3.197,
+            3.197
+          ]
+        },
+        "main_sys_pct": {
+          "median": 0.303,
+          "min": 0.293,
+          "max": 0.34,
+          "n": 3,
+          "values": [
+            0.34,
+            0.293,
+            0.303
+          ]
+        },
+        "proc_cpu_pct": {
+          "median": 6.377,
+          "min": 6.323,
+          "max": 6.503,
+          "n": 3,
+          "values": [
+            6.323,
+            6.377,
+            6.503
+          ]
+        },
+        "workers_cpu_pct": {
+          "median": 1.4,
+          "min": 1.39,
+          "max": 1.41,
+          "n": 3,
+          "values": [
+            1.4,
+            1.39,
+            1.41
+          ]
+        },
+        "children_cpu_pct": {
+          "median": 1.967,
+          "min": 1.926,
+          "max": 2.204,
+          "n": 3,
+          "values": [
+            2.204,
+            1.926,
+            1.967
+          ]
+        },
+        "children_n": {
+          "median": 6,
+          "min": 6,
+          "max": 6,
+          "n": 3,
+          "values": [
+            6,
+            6,
+            6
+          ]
+        },
+        "elu": {
+          "median": 0.032,
+          "min": 0.032,
+          "max": 0.033,
+          "n": 3,
+          "values": [
+            0.032,
+            0.032,
+            0.033
+          ]
+        },
+        "elu_max": {
+          "median": 0.039,
+          "min": 0.037,
+          "max": 0.04,
+          "n": 3,
+          "values": [
+            0.037,
+            0.039,
+            0.04
+          ]
+        },
+        "eld_p50_ms": {
+          "median": 10.093,
+          "min": 10.093,
+          "max": 10.093,
+          "n": 3,
+          "values": [
+            10.093,
+            10.093,
+            10.093
+          ]
+        },
+        "eld_p99_ms": {
+          "median": 10.772,
+          "min": 10.764,
+          "max": 10.772,
+          "n": 3,
+          "values": [
+            10.772,
+            10.764,
+            10.772
+          ]
+        },
+        "eld_max_ms": {
+          "median": 25.788,
+          "min": 20.169,
+          "max": 31.654,
+          "n": 3,
+          "values": [
+            25.788,
+            20.169,
+            31.654
+          ]
+        },
+        "server_eld_max_ms": {
+          "median": 1,
+          "min": 1,
+          "max": 2,
+          "n": 3,
+          "values": [
+            1,
+            2,
+            1
+          ]
+        },
+        "gc_ms_per_s": {
+          "median": 0.644,
+          "min": 0.617,
+          "max": 0.689,
+          "n": 3,
+          "values": [
+            0.644,
+            0.617,
+            0.689
+          ]
+        },
+        "stall_share_40ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "stall_share_100ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "stall_share_500ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_1s_p95": {
+          "median": 11.997,
+          "min": 11.006,
+          "max": 12.002,
+          "n": 3,
+          "values": [
+            11.997,
+            11.006,
+            12.002
+          ]
+        },
+        "main_runq_wait_ms_per_s": {
+          "median": 0.012,
+          "min": 0.011,
+          "max": 0.012,
+          "n": 3,
+          "values": [
+            0.012,
+            0.011,
+            0.012
+          ]
+        },
+        "main_minflt_per_s": {
+          "median": 24.107,
+          "min": 23.913,
+          "max": 26.191,
+          "n": 3,
+          "values": [
+            23.913,
+            24.107,
+            26.191
+          ]
+        },
+        "main_vcs_per_s": {
+          "median": 239.4,
+          "min": 238.1,
+          "max": 239.6,
+          "n": 3,
+          "values": [
+            239.4,
+            239.6,
+            238.1
+          ]
+        },
+        "main_nvcs_per_s": {
+          "median": 0.054,
+          "min": 0.054,
+          "max": 0.067,
+          "n": 3,
+          "values": [
+            0.067,
+            0.054,
+            0.054
+          ]
+        },
+        "main_syscr_per_s": {
+          "median": 341.4,
+          "min": 334.2,
+          "max": 343.5,
+          "n": 3,
+          "values": [
+            343.5,
+            334.2,
+            341.4
+          ]
+        },
+        "main_syscw_per_s": {
+          "median": 146.4,
+          "min": 146.3,
+          "max": 148.4,
+          "n": 3,
+          "values": [
+            148.4,
+            146.3,
+            146.4
+          ]
+        },
+        "proc_syscr_per_s": {
+          "median": 1260.1,
+          "min": 1253.7,
+          "max": 1266.7,
+          "n": 3,
+          "values": [
+            1266.7,
+            1253.7,
+            1260.1
+          ]
+        },
+        "rss_peak_mib": {
+          "median": 618.1,
+          "min": 615.6,
+          "max": 619.2,
+          "n": 3,
+          "values": [
+            618.1,
+            619.2,
+            615.6
+          ]
+        },
+        "heap_peak_mib": {
+          "median": 180.2,
+          "min": 178.9,
+          "max": 184.8,
+          "n": 3,
+          "values": [
+            178.9,
+            184.8,
+            180.2
+          ]
+        },
+        "heap_floor_mib": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "wal_max_mib": {
+          "median": 7.454,
+          "min": 7.414,
+          "max": 7.473,
+          "n": 3,
+          "values": [
+            7.414,
+            7.454,
+            7.473
+          ]
+        },
+        "wal_median_mib": {
+          "median": 7.454,
+          "min": 7.414,
+          "max": 7.473,
+          "n": 3,
+          "values": [
+            7.414,
+            7.454,
+            7.473
+          ]
+        },
+        "reader_tx_avg_ms": {
+          "median": 2.989,
+          "min": 2.976,
+          "max": 3.039,
+          "n": 3,
+          "values": [
+            2.976,
+            3.039,
+            2.989
+          ]
+        },
+        "reader_tx_p95_ms": {
+          "median": 5.776,
+          "min": 5.656,
+          "max": 5.974,
+          "n": 3,
+          "values": [
+            5.776,
+            5.974,
+            5.656
+          ]
+        },
+        "reader_tx_wait_avg_ms": {
+          "median": 0.297,
+          "min": 0.288,
+          "max": 0.304,
+          "n": 3,
+          "values": [
+            0.288,
+            0.304,
+            0.297
+          ]
+        },
+        "reader_tx_wait_p95_ms": {
+          "median": 1.633,
+          "min": 1.562,
+          "max": 1.681,
+          "n": 3,
+          "values": [
+            1.562,
+            1.681,
+            1.633
+          ]
+        },
+        "reader_stmt_p95_ms": {
+          "median": 7.478,
+          "min": 7.378,
+          "max": 7.562,
+          "n": 3,
+          "values": [
+            7.378,
+            7.562,
+            7.478
+          ]
+        },
+        "writer_tx_avg_ms": {
+          "median": 3.35,
+          "min": 3.274,
+          "max": 3.416,
+          "n": 3,
+          "values": [
+            3.416,
+            3.274,
+            3.35
+          ]
+        },
+        "writer_tx_p95_ms": {
+          "median": 7.172,
+          "min": 7.126,
+          "max": 7.8,
+          "n": 3,
+          "values": [
+            7.8,
+            7.126,
+            7.172
+          ]
+        },
+        "writer_tx_wait_p95_ms": {
+          "median": 0.029,
+          "min": 0.028,
+          "max": 0.03,
+          "n": 3,
+          "values": [
+            0.028,
+            0.03,
+            0.029
+          ]
+        },
+        "reader_tx_per_s": {
+          "median": 5.05,
+          "min": 5.05,
+          "max": 5.05,
+          "n": 3,
+          "values": [
+            5.05,
+            5.05,
+            5.05
+          ]
+        },
+        "writer_tx_per_s": {
+          "median": 2.387,
+          "min": 2.377,
+          "max": 2.423,
+          "n": 3,
+          "values": [
+            2.377,
+            2.423,
+            2.387
+          ]
+        },
+        "reader_pool_occupancy": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reader_free_while_waiting_s": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "sql_time_ms_per_s": {
+          "median": 5.101,
+          "min": 5.059,
+          "max": 5.141,
+          "n": 3,
+          "values": [
+            5.141,
+            5.059,
+            5.101
+          ]
+        },
+        "get_thread_shell_p95_ms": {
+          "median": 5.145,
+          "min": 4.794,
+          "max": 5.185,
+          "n": 3,
+          "values": [
+            5.145,
+            4.794,
+            5.185
+          ]
+        },
+        "snapshot_window_p95_ms": {
+          "median": 96.659,
+          "min": 96.607,
+          "max": 98.696,
+          "n": 3,
+          "values": [
+            96.659,
+            96.607,
+            98.696
+          ]
+        },
+        "mcp_auth_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "turn_start_p50_ms": {
+          "median": 43.597,
+          "min": 43.04,
+          "max": 43.762,
+          "n": 3,
+          "values": [
+            43.597,
+            43.04,
+            43.762
+          ]
+        },
+        "handle_run_update_p95_ms": {
+          "median": 16.023,
+          "min": 15.951,
+          "max": 16.72,
+          "n": 3,
+          "values": [
+            15.951,
+            16.72,
+            16.023
+          ]
+        },
+        "effect_queue_wait_p50_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "effect_queue_wait_p90_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "spans_in_window": {
+          "median": 30815,
+          "min": 30802,
+          "max": 30870,
+          "n": 3,
+          "values": [
+            30802,
+            30870,
+            30815
+          ]
+        },
+        "trace_dropped": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_commands_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_ms_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "shutdown_s": {
+          "median": 1.955,
+          "min": 1.54,
+          "max": 2.245,
+          "n": 3,
+          "values": [
+            1.955,
+            1.54,
+            2.245
+          ]
+        },
+        "buffer_full_warnings": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "server_warn_lines": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 3,
+          "values": [
+            1,
+            1,
+            1
+          ]
+        },
+        "server_error_lines": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "stream_resyncs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_busy_pct": {
+          "median": 0.792,
+          "min": 0.781,
+          "max": 0.806,
+          "n": 3,
+          "values": [
+            0.806,
+            0.792,
+            0.781
+          ]
+        },
+        "host_steal_pct": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_iowait_pct": {
+          "median": 0.009,
+          "min": 0.009,
+          "max": 0.01,
+          "n": 3,
+          "values": [
+            0.009,
+            0.01,
+            0.009
+          ]
+        },
+        "fork_effect_queue_wait_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "fork_run_effect_p95_ms": {
+          "median": 90.683,
+          "min": 86.38,
+          "max": 91.129,
+          "n": 3,
+          "values": [
+            91.129,
+            86.38,
+            90.683
+          ]
+        },
+        "fork_decode_projection_p95_ms": {
+          "median": 0.856,
+          "min": 0.838,
+          "max": 0.86,
+          "n": 3,
+          "values": [
+            0.838,
+            0.856,
+            0.86
+          ]
+        },
+        "fork_admission_changes": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "commit_lane_busy_share": {
+          "median": 0.005,
+          "min": 0.005,
+          "max": 0.005,
+          "n": 3,
+          "values": [
+            0.005,
+            0.005,
+            0.005
+          ]
+        }
+      }
+    },
+    "50": {
+      "attempts": [
+        {
+          "n": 1,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T06:23:36Z",
+          "cycle_s": 401.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 50,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.531,
+            "p95_ratio": 1.138,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 2,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T07:12:15Z",
+          "cycle_s": 401.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 50,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.531,
+            "p95_ratio": 1.138,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 3,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T08:00:53Z",
+          "cycle_s": 400.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 50,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.531,
+            "p95_ratio": 1.138,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        }
+      ],
+      "valid": 3,
+      "total": 3,
+      "saturated": false,
+      "agents_total": 50,
+      "metrics": {
+        "turns_completed": {
+          "median": 250,
+          "min": 250,
+          "max": 250,
+          "n": 3,
+          "values": [
+            250,
+            250,
+            250
+          ]
+        },
+        "agents_served": {
+          "median": 50,
+          "min": 50,
+          "max": 50,
+          "n": 3,
+          "values": [
+            50,
+            50,
+            50
+          ]
+        },
+        "turn_p50_ms": {
+          "median": 6218.9,
+          "min": 6152.6,
+          "max": 6447.8,
+          "n": 3,
+          "values": [
+            6218.9,
+            6447.8,
+            6152.6
+          ]
+        },
+        "turn_p95_ms": {
+          "median": 8447.9,
+          "min": 8439.7,
+          "max": 8602.5,
+          "n": 3,
+          "values": [
+            8439.7,
+            8602.5,
+            8447.9
+          ]
+        },
+        "dispatch_p50_ms": {
+          "median": 52.196,
+          "min": 47.544,
+          "max": 55.086,
+          "n": 3,
+          "values": [
+            47.544,
+            55.086,
+            52.196
+          ]
+        },
+        "dispatch_p95_ms": {
+          "median": 169.1,
+          "min": 164,
+          "max": 174.1,
+          "n": 3,
+          "values": [
+            164,
+            174.1,
+            169.1
+          ]
+        },
+        "first_item_p50_ms": {
+          "median": 2100,
+          "min": 2078,
+          "max": 2106.4,
+          "n": 3,
+          "values": [
+            2078,
+            2106.4,
+            2100
+          ]
+        },
+        "push_p95_ms": {
+          "median": 208,
+          "min": 164,
+          "max": 255,
+          "n": 3,
+          "values": [
+            164,
+            255,
+            208
+          ]
+        },
+        "switch_open_p50_ms": {
+          "median": 32.88,
+          "min": 32.445,
+          "max": 35.43,
+          "n": 3,
+          "values": [
+            32.88,
+            32.445,
+            35.43
+          ]
+        },
+        "switch_sync_p95_ms": {
+          "median": 10.536,
+          "min": 5.448,
+          "max": 19.935,
+          "n": 3,
+          "values": [
+            10.536,
+            19.935,
+            5.448
+          ]
+        },
+        "shell_sync_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "poll_thread_read_p95_ms": {
+          "median": 66.916,
+          "min": 64.682,
+          "max": 80.604,
+          "n": 3,
+          "values": [
+            64.682,
+            66.916,
+            80.604
+          ]
+        },
+        "poll_project_list_p95_ms": {
+          "median": 19.557,
+          "min": 19.451,
+          "max": 31.43,
+          "n": 3,
+          "values": [
+            31.43,
+            19.557,
+            19.451
+          ]
+        },
+        "poll_http_bounded_p95_ms": {
+          "median": 132.2,
+          "min": 121.3,
+          "max": 143.4,
+          "n": 3,
+          "values": [
+            132.2,
+            121.3,
+            143.4
+          ]
+        },
+        "session_mcp_p95_ms": {
+          "median": 44.039,
+          "min": 35.926,
+          "max": 48.668,
+          "n": 3,
+          "values": [
+            48.668,
+            44.039,
+            35.926
+          ]
+        },
+        "thread_events_per_s": {
+          "median": 0.37,
+          "min": 0.347,
+          "max": 0.4,
+          "n": 3,
+          "values": [
+            0.4,
+            0.347,
+            0.37
+          ]
+        },
+        "shell_events_per_s": {
+          "median": 20.16,
+          "min": 20.1,
+          "max": 20.25,
+          "n": 3,
+          "values": [
+            20.1,
+            20.16,
+            20.25
+          ]
+        },
+        "client_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "client_unfinished": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_pct": {
+          "median": 21.527,
+          "min": 20.933,
+          "max": 22.063,
+          "n": 3,
+          "values": [
+            20.933,
+            21.527,
+            22.063
+          ]
+        },
+        "main_user_pct": {
+          "median": 20.01,
+          "min": 19.45,
+          "max": 20.45,
+          "n": 3,
+          "values": [
+            19.45,
+            20.01,
+            20.45
+          ]
+        },
+        "main_sys_pct": {
+          "median": 1.517,
+          "min": 1.483,
+          "max": 1.613,
+          "n": 3,
+          "values": [
+            1.483,
+            1.517,
+            1.613
+          ]
+        },
+        "proc_cpu_pct": {
+          "median": 35.52,
+          "min": 34.573,
+          "max": 36.696,
+          "n": 3,
+          "values": [
+            34.573,
+            35.52,
+            36.696
+          ]
+        },
+        "workers_cpu_pct": {
+          "median": 10.243,
+          "min": 10.083,
+          "max": 10.483,
+          "n": 3,
+          "values": [
+            10.083,
+            10.243,
+            10.483
+          ]
+        },
+        "children_cpu_pct": {
+          "median": 9.666,
+          "min": 9.579,
+          "max": 9.783,
+          "n": 3,
+          "values": [
+            9.579,
+            9.666,
+            9.783
+          ]
+        },
+        "children_n": {
+          "median": 104,
+          "min": 104,
+          "max": 104,
+          "n": 3,
+          "values": [
+            104,
+            104,
+            104
+          ]
+        },
+        "elu": {
+          "median": 0.199,
+          "min": 0.193,
+          "max": 0.204,
+          "n": 3,
+          "values": [
+            0.193,
+            0.199,
+            0.204
+          ]
+        },
+        "elu_max": {
+          "median": 0.404,
+          "min": 0.403,
+          "max": 0.419,
+          "n": 3,
+          "values": [
+            0.403,
+            0.419,
+            0.404
+          ]
+        },
+        "eld_p50_ms": {
+          "median": 10.093,
+          "min": 10.093,
+          "max": 10.093,
+          "n": 3,
+          "values": [
+            10.093,
+            10.093,
+            10.093
+          ]
+        },
+        "eld_p99_ms": {
+          "median": 12.1,
+          "min": 12.009,
+          "max": 12.214,
+          "n": 3,
+          "values": [
+            12.009,
+            12.214,
+            12.1
+          ]
+        },
+        "eld_max_ms": {
+          "median": 41.222,
+          "min": 37.88,
+          "max": 41.681,
+          "n": 3,
+          "values": [
+            41.681,
+            37.88,
+            41.222
+          ]
+        },
+        "server_eld_max_ms": {
+          "median": 4,
+          "min": 3,
+          "max": 5,
+          "n": 3,
+          "values": [
+            4,
+            5,
+            3
+          ]
+        },
+        "gc_ms_per_s": {
+          "median": 4.2,
+          "min": 3.587,
+          "max": 4.551,
+          "n": 3,
+          "values": [
+            3.587,
+            4.2,
+            4.551
+          ]
+        },
+        "stall_share_40ms": {
+          "median": 0.333,
+          "min": 0,
+          "max": 0.667,
+          "n": 3,
+          "values": [
+            0.333,
+            0,
+            0.667
+          ]
+        },
+        "stall_share_100ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "stall_share_500ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_1s_p95": {
+          "median": 95.968,
+          "min": 89.983,
+          "max": 97.093,
+          "n": 3,
+          "values": [
+            97.093,
+            89.983,
+            95.968
+          ]
+        },
+        "main_runq_wait_ms_per_s": {
+          "median": 0.032,
+          "min": 0.027,
+          "max": 0.035,
+          "n": 3,
+          "values": [
+            0.035,
+            0.027,
+            0.032
+          ]
+        },
+        "main_minflt_per_s": {
+          "median": 579.8,
+          "min": 537.6,
+          "max": 674.6,
+          "n": 3,
+          "values": [
+            537.6,
+            579.8,
+            674.6
+          ]
+        },
+        "main_vcs_per_s": {
+          "median": 466.2,
+          "min": 446.5,
+          "max": 492.3,
+          "n": 3,
+          "values": [
+            492.3,
+            446.5,
+            466.2
+          ]
+        },
+        "main_nvcs_per_s": {
+          "median": 0.569,
+          "min": 0.555,
+          "max": 0.619,
+          "n": 3,
+          "values": [
+            0.555,
+            0.619,
+            0.569
+          ]
+        },
+        "main_syscr_per_s": {
+          "median": 1444.7,
+          "min": 1397,
+          "max": 1509.6,
+          "n": 3,
+          "values": [
+            1509.6,
+            1397,
+            1444.7
+          ]
+        },
+        "main_syscw_per_s": {
+          "median": 730.6,
+          "min": 728.5,
+          "max": 761.7,
+          "n": 3,
+          "values": [
+            728.5,
+            730.6,
+            761.7
+          ]
+        },
+        "proc_syscr_per_s": {
+          "median": 5672.7,
+          "min": 5629.6,
+          "max": 5709.2,
+          "n": 3,
+          "values": [
+            5709.2,
+            5629.6,
+            5672.7
+          ]
+        },
+        "rss_peak_mib": {
+          "median": 1022.9,
+          "min": 1017.6,
+          "max": 1059.4,
+          "n": 3,
+          "values": [
+            1017.6,
+            1022.9,
+            1059.4
+          ]
+        },
+        "heap_peak_mib": {
+          "median": 494.1,
+          "min": 468.6,
+          "max": 506.8,
+          "n": 3,
+          "values": [
+            468.6,
+            494.1,
+            506.8
+          ]
+        },
+        "heap_floor_mib": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "wal_max_mib": {
+          "median": 40.399,
+          "min": 39.959,
+          "max": 40.47,
+          "n": 3,
+          "values": [
+            40.399,
+            40.47,
+            39.959
+          ]
+        },
+        "wal_median_mib": {
+          "median": 40.399,
+          "min": 39.959,
+          "max": 40.47,
+          "n": 3,
+          "values": [
+            40.399,
+            40.47,
+            39.959
+          ]
+        },
+        "reader_tx_avg_ms": {
+          "median": 5.356,
+          "min": 5.226,
+          "max": 5.409,
+          "n": 3,
+          "values": [
+            5.226,
+            5.356,
+            5.409
+          ]
+        },
+        "reader_tx_p95_ms": {
+          "median": 14.499,
+          "min": 14.447,
+          "max": 14.931,
+          "n": 3,
+          "values": [
+            14.931,
+            14.447,
+            14.499
+          ]
+        },
+        "reader_tx_wait_avg_ms": {
+          "median": 1.024,
+          "min": 1.016,
+          "max": 1.092,
+          "n": 3,
+          "values": [
+            1.092,
+            1.024,
+            1.016
+          ]
+        },
+        "reader_tx_wait_p95_ms": {
+          "median": 6.168,
+          "min": 6.095,
+          "max": 6.457,
+          "n": 3,
+          "values": [
+            6.457,
+            6.095,
+            6.168
+          ]
+        },
+        "reader_stmt_p95_ms": {
+          "median": 4.625,
+          "min": 4.594,
+          "max": 5.255,
+          "n": 3,
+          "values": [
+            4.594,
+            5.255,
+            4.625
+          ]
+        },
+        "writer_tx_avg_ms": {
+          "median": 8.937,
+          "min": 8.839,
+          "max": 9.376,
+          "n": 3,
+          "values": [
+            8.839,
+            8.937,
+            9.376
+          ]
+        },
+        "writer_tx_p95_ms": {
+          "median": 31.373,
+          "min": 30.941,
+          "max": 32.794,
+          "n": 3,
+          "values": [
+            31.373,
+            30.941,
+            32.794
+          ]
+        },
+        "writer_tx_wait_p95_ms": {
+          "median": 19.764,
+          "min": 18.916,
+          "max": 20.749,
+          "n": 3,
+          "values": [
+            19.764,
+            18.916,
+            20.749
+          ]
+        },
+        "reader_tx_per_s": {
+          "median": 50.127,
+          "min": 50.04,
+          "max": 50.22,
+          "n": 3,
+          "values": [
+            50.127,
+            50.04,
+            50.22
+          ]
+        },
+        "writer_tx_per_s": {
+          "median": 17.707,
+          "min": 17.6,
+          "max": 17.74,
+          "n": 3,
+          "values": [
+            17.707,
+            17.74,
+            17.6
+          ]
+        },
+        "reader_pool_occupancy": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reader_free_while_waiting_s": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "sql_time_ms_per_s": {
+          "median": 92.941,
+          "min": 88.211,
+          "max": 95.111,
+          "n": 3,
+          "values": [
+            88.211,
+            92.941,
+            95.111
+          ]
+        },
+        "get_thread_shell_p95_ms": {
+          "median": 19.63,
+          "min": 19.284,
+          "max": 20.638,
+          "n": 3,
+          "values": [
+            20.638,
+            19.284,
+            19.63
+          ]
+        },
+        "snapshot_window_p95_ms": {
+          "median": 97.354,
+          "min": 93.265,
+          "max": 107,
+          "n": 3,
+          "values": [
+            97.354,
+            93.265,
+            107
+          ]
+        },
+        "mcp_auth_p95_ms": {
+          "median": 1.67,
+          "min": 1.564,
+          "max": 1.766,
+          "n": 3,
+          "values": [
+            1.564,
+            1.766,
+            1.67
+          ]
+        },
+        "turn_start_p50_ms": {
+          "median": 92.447,
+          "min": 80.472,
+          "max": 94.292,
+          "n": 3,
+          "values": [
+            80.472,
+            92.447,
+            94.292
+          ]
+        },
+        "handle_run_update_p95_ms": {
+          "median": 38.993,
+          "min": 38.566,
+          "max": 41.164,
+          "n": 3,
+          "values": [
+            38.993,
+            41.164,
+            38.566
+          ]
+        },
+        "effect_queue_wait_p50_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "effect_queue_wait_p90_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "spans_in_window": {
+          "median": 295241,
+          "min": 294802,
+          "max": 295528,
+          "n": 3,
+          "values": [
+            295241,
+            294802,
+            295528
+          ]
+        },
+        "trace_dropped": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_commands_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_ms_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "shutdown_s": {
+          "median": 2.727,
+          "min": 2.08,
+          "max": 2.912,
+          "n": 3,
+          "values": [
+            2.912,
+            2.08,
+            2.727
+          ]
+        },
+        "buffer_full_warnings": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "server_warn_lines": {
+          "median": 31,
+          "min": 31,
+          "max": 31,
+          "n": 3,
+          "values": [
+            31,
+            31,
+            31
+          ]
+        },
+        "server_error_lines": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "stream_resyncs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_busy_pct": {
+          "median": 3.307,
+          "min": 3.24,
+          "max": 3.461,
+          "n": 3,
+          "values": [
+            3.24,
+            3.307,
+            3.461
+          ]
+        },
+        "host_steal_pct": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_iowait_pct": {
+          "median": 0.032,
+          "min": 0.031,
+          "max": 0.033,
+          "n": 3,
+          "values": [
+            0.033,
+            0.032,
+            0.031
+          ]
+        },
+        "fork_effect_queue_wait_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "fork_run_effect_p95_ms": {
+          "median": 384.1,
+          "min": 380.1,
+          "max": 386.6,
+          "n": 3,
+          "values": [
+            384.1,
+            386.6,
+            380.1
+          ]
+        },
+        "fork_decode_projection_p95_ms": {
+          "median": 0.753,
+          "min": 0.738,
+          "max": 0.755,
+          "n": 3,
+          "values": [
+            0.755,
+            0.753,
+            0.738
+          ]
+        },
+        "fork_admission_changes": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "commit_lane_busy_share": {
+          "median": 0.087,
+          "min": 0.083,
+          "max": 0.088,
+          "n": 3,
+          "values": [
+            0.083,
+            0.087,
+            0.088
+          ]
+        }
+      }
+    },
+    "100": {
+      "attempts": [
+        {
+          "n": 1,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T06:30:24Z",
+          "cycle_s": 402.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 100,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.406,
+            "p95_ratio": 1.12,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 2,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T07:19:03Z",
+          "cycle_s": 402.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 100,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.406,
+            "p95_ratio": 1.12,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 3,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T08:07:40Z",
+          "cycle_s": 403.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 100,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.406,
+            "p95_ratio": 1.12,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        }
+      ],
+      "valid": 3,
+      "total": 3,
+      "saturated": false,
+      "agents_total": 100,
+      "metrics": {
+        "turns_completed": {
+          "median": 404,
+          "min": 403,
+          "max": 407,
+          "n": 3,
+          "values": [
+            403,
+            407,
+            404
+          ]
+        },
+        "agents_served": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "n": 3,
+          "values": [
+            100,
+            100,
+            100
+          ]
+        },
+        "turn_p50_ms": {
+          "median": 14646.2,
+          "min": 14461.6,
+          "max": 14704.1,
+          "n": 3,
+          "values": [
+            14646.2,
+            14704.1,
+            14461.6
+          ]
+        },
+        "turn_p95_ms": {
+          "median": 17009.9,
+          "min": 16972.7,
+          "max": 17537.5,
+          "n": 3,
+          "values": [
+            16972.7,
+            17537.5,
+            17009.9
+          ]
+        },
+        "dispatch_p50_ms": {
+          "median": 126.6,
+          "min": 120.5,
+          "max": 129.4,
+          "n": 3,
+          "values": [
+            120.5,
+            126.6,
+            129.4
+          ]
+        },
+        "dispatch_p95_ms": {
+          "median": 261.6,
+          "min": 255.1,
+          "max": 305.2,
+          "n": 3,
+          "values": [
+            255.1,
+            261.6,
+            305.2
+          ]
+        },
+        "first_item_p50_ms": {
+          "median": 3823,
+          "min": 3597.9,
+          "max": 3918.1,
+          "n": 3,
+          "values": [
+            3918.1,
+            3597.9,
+            3823
+          ]
+        },
+        "push_p95_ms": {
+          "median": 246,
+          "min": 215,
+          "max": 335,
+          "n": 3,
+          "values": [
+            246,
+            335,
+            215
+          ]
+        },
+        "switch_open_p50_ms": {
+          "median": 25.563,
+          "min": 23.246,
+          "max": 45.508,
+          "n": 3,
+          "values": [
+            45.508,
+            25.563,
+            23.246
+          ]
+        },
+        "switch_sync_p95_ms": {
+          "median": 3.452,
+          "min": 2.452,
+          "max": 3.673,
+          "n": 3,
+          "values": [
+            3.673,
+            3.452,
+            2.452
+          ]
+        },
+        "shell_sync_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "poll_thread_read_p95_ms": {
+          "median": 101.2,
+          "min": 82.997,
+          "max": 122.5,
+          "n": 3,
+          "values": [
+            82.997,
+            122.5,
+            101.2
+          ]
+        },
+        "poll_project_list_p95_ms": {
+          "median": 36.558,
+          "min": 24.817,
+          "max": 41.149,
+          "n": 3,
+          "values": [
+            24.817,
+            36.558,
+            41.149
+          ]
+        },
+        "poll_http_bounded_p95_ms": {
+          "median": 118.3,
+          "min": 109,
+          "max": 135.6,
+          "n": 3,
+          "values": [
+            118.3,
+            135.6,
+            109
+          ]
+        },
+        "session_mcp_p95_ms": {
+          "median": 92.57,
+          "min": 86.085,
+          "max": 93.846,
+          "n": 3,
+          "values": [
+            93.846,
+            92.57,
+            86.085
+          ]
+        },
+        "thread_events_per_s": {
+          "median": 0.56,
+          "min": 0.533,
+          "max": 0.56,
+          "n": 3,
+          "values": [
+            0.533,
+            0.56,
+            0.56
+          ]
+        },
+        "shell_events_per_s": {
+          "median": 34.03,
+          "min": 33.93,
+          "max": 34.06,
+          "n": 3,
+          "values": [
+            34.06,
+            34.03,
+            33.93
+          ]
+        },
+        "client_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "client_unfinished": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_pct": {
+          "median": 34.39,
+          "min": 33.89,
+          "max": 35.76,
+          "n": 3,
+          "values": [
+            34.39,
+            35.76,
+            33.89
+          ]
+        },
+        "main_user_pct": {
+          "median": 32.32,
+          "min": 31.87,
+          "max": 33.527,
+          "n": 3,
+          "values": [
+            32.32,
+            33.527,
+            31.87
+          ]
+        },
+        "main_sys_pct": {
+          "median": 2.07,
+          "min": 2.02,
+          "max": 2.233,
+          "n": 3,
+          "values": [
+            2.07,
+            2.233,
+            2.02
+          ]
+        },
+        "proc_cpu_pct": {
+          "median": 58.17,
+          "min": 55.493,
+          "max": 59.38,
+          "n": 3,
+          "values": [
+            58.17,
+            59.38,
+            55.493
+          ]
+        },
+        "workers_cpu_pct": {
+          "median": 17.483,
+          "min": 16.77,
+          "max": 18.033,
+          "n": 3,
+          "values": [
+            18.033,
+            17.483,
+            16.77
+          ]
+        },
+        "children_cpu_pct": {
+          "median": 16.438,
+          "min": 15.957,
+          "max": 16.505,
+          "n": 3,
+          "values": [
+            16.505,
+            16.438,
+            15.957
+          ]
+        },
+        "children_n": {
+          "median": 204,
+          "min": 204,
+          "max": 204,
+          "n": 3,
+          "values": [
+            204,
+            204,
+            204
+          ]
+        },
+        "elu": {
+          "median": 0.356,
+          "min": 0.351,
+          "max": 0.356,
+          "n": 3,
+          "values": [
+            0.356,
+            0.356,
+            0.351
+          ]
+        },
+        "elu_max": {
+          "median": 0.693,
+          "min": 0.661,
+          "max": 0.717,
+          "n": 3,
+          "values": [
+            0.693,
+            0.717,
+            0.661
+          ]
+        },
+        "eld_p50_ms": {
+          "median": 10.093,
+          "min": 10.084,
+          "max": 10.093,
+          "n": 3,
+          "values": [
+            10.093,
+            10.093,
+            10.084
+          ]
+        },
+        "eld_p99_ms": {
+          "median": 16.72,
+          "min": 16.515,
+          "max": 16.859,
+          "n": 3,
+          "values": [
+            16.72,
+            16.515,
+            16.859
+          ]
+        },
+        "eld_max_ms": {
+          "median": 77.791,
+          "min": 76.087,
+          "max": 154.3,
+          "n": 3,
+          "values": [
+            76.087,
+            77.791,
+            154.3
+          ]
+        },
+        "server_eld_max_ms": {
+          "median": 14,
+          "min": 9,
+          "max": 15,
+          "n": 3,
+          "values": [
+            15,
+            9,
+            14
+          ]
+        },
+        "gc_ms_per_s": {
+          "median": 8.606,
+          "min": 7.008,
+          "max": 8.612,
+          "n": 3,
+          "values": [
+            8.606,
+            8.612,
+            7.008
+          ]
+        },
+        "stall_share_40ms": {
+          "median": 2.676,
+          "min": 2.676,
+          "max": 3.667,
+          "n": 3,
+          "values": [
+            3.667,
+            2.676,
+            2.676
+          ]
+        },
+        "stall_share_100ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0.334,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0.334
+          ]
+        },
+        "stall_share_500ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_1s_p95": {
+          "median": 99.097,
+          "min": 99.019,
+          "max": 99.113,
+          "n": 3,
+          "values": [
+            99.113,
+            99.097,
+            99.019
+          ]
+        },
+        "main_runq_wait_ms_per_s": {
+          "median": 0.042,
+          "min": 0.035,
+          "max": 0.052,
+          "n": 3,
+          "values": [
+            0.035,
+            0.042,
+            0.052
+          ]
+        },
+        "main_minflt_per_s": {
+          "median": 899.1,
+          "min": 865.5,
+          "max": 1043.6,
+          "n": 3,
+          "values": [
+            865.5,
+            1043.6,
+            899.1
+          ]
+        },
+        "main_vcs_per_s": {
+          "median": 335.6,
+          "min": 328.1,
+          "max": 359.3,
+          "n": 3,
+          "values": [
+            335.6,
+            359.3,
+            328.1
+          ]
+        },
+        "main_nvcs_per_s": {
+          "median": 1.03,
+          "min": 0.97,
+          "max": 1.057,
+          "n": 3,
+          "values": [
+            0.97,
+            1.057,
+            1.03
+          ]
+        },
+        "main_syscr_per_s": {
+          "median": 1566.8,
+          "min": 1566.2,
+          "max": 1665,
+          "n": 3,
+          "values": [
+            1566.2,
+            1665,
+            1566.8
+          ]
+        },
+        "main_syscw_per_s": {
+          "median": 1109.9,
+          "min": 1107.3,
+          "max": 1132,
+          "n": 3,
+          "values": [
+            1107.3,
+            1132,
+            1109.9
+          ]
+        },
+        "proc_syscr_per_s": {
+          "median": 9693.2,
+          "min": 9542.1,
+          "max": 9700,
+          "n": 3,
+          "values": [
+            9693.2,
+            9542.1,
+            9700
+          ]
+        },
+        "rss_peak_mib": {
+          "median": 1601.3,
+          "min": 1504.8,
+          "max": 1722.9,
+          "n": 3,
+          "values": [
+            1722.9,
+            1601.3,
+            1504.8
+          ]
+        },
+        "heap_peak_mib": {
+          "median": 823.2,
+          "min": 661.7,
+          "max": 956,
+          "n": 3,
+          "values": [
+            661.7,
+            956,
+            823.2
+          ]
+        },
+        "heap_floor_mib": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "wal_max_mib": {
+          "median": 52.992,
+          "min": 52.234,
+          "max": 56.12,
+          "n": 3,
+          "values": [
+            52.992,
+            56.12,
+            52.234
+          ]
+        },
+        "wal_median_mib": {
+          "median": 52.992,
+          "min": 52.234,
+          "max": 56.12,
+          "n": 3,
+          "values": [
+            52.992,
+            56.12,
+            52.234
+          ]
+        },
+        "reader_tx_avg_ms": {
+          "median": 7.892,
+          "min": 7.824,
+          "max": 7.955,
+          "n": 3,
+          "values": [
+            7.892,
+            7.955,
+            7.824
+          ]
+        },
+        "reader_tx_p95_ms": {
+          "median": 20.098,
+          "min": 19.812,
+          "max": 20.751,
+          "n": 3,
+          "values": [
+            20.098,
+            20.751,
+            19.812
+          ]
+        },
+        "reader_tx_wait_avg_ms": {
+          "median": 2.329,
+          "min": 2.317,
+          "max": 2.359,
+          "n": 3,
+          "values": [
+            2.329,
+            2.359,
+            2.317
+          ]
+        },
+        "reader_tx_wait_p95_ms": {
+          "median": 11.135,
+          "min": 11.071,
+          "max": 11.482,
+          "n": 3,
+          "values": [
+            11.135,
+            11.482,
+            11.071
+          ]
+        },
+        "reader_stmt_p95_ms": {
+          "median": 7.591,
+          "min": 7.063,
+          "max": 7.743,
+          "n": 3,
+          "values": [
+            7.591,
+            7.063,
+            7.743
+          ]
+        },
+        "writer_tx_avg_ms": {
+          "median": 21.415,
+          "min": 20.737,
+          "max": 21.667,
+          "n": 3,
+          "values": [
+            20.737,
+            21.415,
+            21.667
+          ]
+        },
+        "writer_tx_p95_ms": {
+          "median": 69.799,
+          "min": 64.396,
+          "max": 71.295,
+          "n": 3,
+          "values": [
+            64.396,
+            71.295,
+            69.799
+          ]
+        },
+        "writer_tx_wait_p95_ms": {
+          "median": 53.435,
+          "min": 47.721,
+          "max": 54.483,
+          "n": 3,
+          "values": [
+            47.721,
+            53.435,
+            54.483
+          ]
+        },
+        "reader_tx_per_s": {
+          "median": 85.3,
+          "min": 85.06,
+          "max": 85.75,
+          "n": 3,
+          "values": [
+            85.06,
+            85.75,
+            85.3
+          ]
+        },
+        "writer_tx_per_s": {
+          "median": 21.01,
+          "min": 20.897,
+          "max": 21.34,
+          "n": 3,
+          "values": [
+            21.01,
+            21.34,
+            20.897
+          ]
+        },
+        "reader_pool_occupancy": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reader_free_while_waiting_s": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "sql_time_ms_per_s": {
+          "median": 290.2,
+          "min": 282.7,
+          "max": 290.4,
+          "n": 3,
+          "values": [
+            290.2,
+            282.7,
+            290.4
+          ]
+        },
+        "get_thread_shell_p95_ms": {
+          "median": 23.425,
+          "min": 23.12,
+          "max": 25.064,
+          "n": 3,
+          "values": [
+            23.425,
+            25.064,
+            23.12
+          ]
+        },
+        "snapshot_window_p95_ms": {
+          "median": 79.179,
+          "min": 77.311,
+          "max": 102.3,
+          "n": 3,
+          "values": [
+            79.179,
+            102.3,
+            77.311
+          ]
+        },
+        "mcp_auth_p95_ms": {
+          "median": 5.81,
+          "min": 5.81,
+          "max": 10.263,
+          "n": 3,
+          "values": [
+            5.81,
+            10.263,
+            5.81
+          ]
+        },
+        "turn_start_p50_ms": {
+          "median": 183.4,
+          "min": 172.5,
+          "max": 187,
+          "n": 3,
+          "values": [
+            172.5,
+            183.4,
+            187
+          ]
+        },
+        "handle_run_update_p95_ms": {
+          "median": 51.271,
+          "min": 47.373,
+          "max": 55.618,
+          "n": 3,
+          "values": [
+            55.618,
+            47.373,
+            51.271
+          ]
+        },
+        "effect_queue_wait_p50_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "effect_queue_wait_p90_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "spans_in_window": {
+          "median": 476847,
+          "min": 475568,
+          "max": 479536,
+          "n": 3,
+          "values": [
+            475568,
+            479536,
+            476847
+          ]
+        },
+        "trace_dropped": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_commands_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_ms_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "shutdown_s": {
+          "median": 4.288,
+          "min": 3.834,
+          "max": 4.718,
+          "n": 3,
+          "values": [
+            4.288,
+            4.718,
+            3.834
+          ]
+        },
+        "buffer_full_warnings": {
+          "median": 4,
+          "min": 4,
+          "max": 4,
+          "n": 3,
+          "values": [
+            4,
+            4,
+            4
+          ]
+        },
+        "server_warn_lines": {
+          "median": 65,
+          "min": 65,
+          "max": 65,
+          "n": 3,
+          "values": [
+            65,
+            65,
+            65
+          ]
+        },
+        "server_error_lines": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "stream_resyncs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_busy_pct": {
+          "median": 5.517,
+          "min": 5.185,
+          "max": 5.518,
+          "n": 3,
+          "values": [
+            5.518,
+            5.517,
+            5.185
+          ]
+        },
+        "host_steal_pct": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_iowait_pct": {
+          "median": 0.045,
+          "min": 0.045,
+          "max": 0.048,
+          "n": 3,
+          "values": [
+            0.045,
+            0.045,
+            0.048
+          ]
+        },
+        "fork_effect_queue_wait_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "fork_run_effect_p95_ms": {
+          "median": 452.8,
+          "min": 452.6,
+          "max": 490.2,
+          "n": 3,
+          "values": [
+            490.2,
+            452.6,
+            452.8
+          ]
+        },
+        "fork_decode_projection_p95_ms": {
+          "median": 0.711,
+          "min": 0.71,
+          "max": 0.747,
+          "n": 3,
+          "values": [
+            0.711,
+            0.747,
+            0.71
+          ]
+        },
+        "fork_admission_changes": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "commit_lane_busy_share": {
+          "median": 0.196,
+          "min": 0.193,
+          "max": 0.198,
+          "n": 3,
+          "values": [
+            0.196,
+            0.198,
+            0.193
+          ]
+        }
+      }
+    },
+    "150": {
+      "attempts": [
+        {
+          "n": 1,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T06:37:13Z",
+          "cycle_s": 433.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 150,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.438,
+            "p95_ratio": 1.078,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 2,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T07:25:53Z",
+          "cycle_s": 435.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 150,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.438,
+            "p95_ratio": 1.078,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 3,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T08:14:31Z",
+          "cycle_s": 431.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 150,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.438,
+            "p95_ratio": 1.078,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        }
+      ],
+      "valid": 3,
+      "total": 3,
+      "saturated": false,
+      "agents_total": 150,
+      "metrics": {
+        "turns_completed": {
+          "median": 540,
+          "min": 525,
+          "max": 602,
+          "n": 3,
+          "values": [
+            525,
+            540,
+            602
+          ]
+        },
+        "agents_served": {
+          "median": 150,
+          "min": 150,
+          "max": 150,
+          "n": 3,
+          "values": [
+            150,
+            150,
+            150
+          ]
+        },
+        "turn_p50_ms": {
+          "median": 22929,
+          "min": 22008.3,
+          "max": 22963.1,
+          "n": 3,
+          "values": [
+            22929,
+            22963.1,
+            22008.3
+          ]
+        },
+        "turn_p95_ms": {
+          "median": 26557.3,
+          "min": 26112.3,
+          "max": 26628.3,
+          "n": 3,
+          "values": [
+            26112.3,
+            26628.3,
+            26557.3
+          ]
+        },
+        "dispatch_p50_ms": {
+          "median": 153.1,
+          "min": 148.3,
+          "max": 156.5,
+          "n": 3,
+          "values": [
+            153.1,
+            156.5,
+            148.3
+          ]
+        },
+        "dispatch_p95_ms": {
+          "median": 272.9,
+          "min": 269.7,
+          "max": 293.5,
+          "n": 3,
+          "values": [
+            293.5,
+            272.9,
+            269.7
+          ]
+        },
+        "first_item_p50_ms": {
+          "median": 5295,
+          "min": 4838.7,
+          "max": 5759.4,
+          "n": 3,
+          "values": [
+            5759.4,
+            5295,
+            4838.7
+          ]
+        },
+        "push_p95_ms": {
+          "median": 148,
+          "min": 124,
+          "max": 439,
+          "n": 3,
+          "values": [
+            148,
+            124,
+            439
+          ]
+        },
+        "switch_open_p50_ms": {
+          "median": 58.354,
+          "min": 55.427,
+          "max": 58.804,
+          "n": 3,
+          "values": [
+            55.427,
+            58.804,
+            58.354
+          ]
+        },
+        "switch_sync_p95_ms": {
+          "median": 7.861,
+          "min": 6.701,
+          "max": 10.351,
+          "n": 3,
+          "values": [
+            7.861,
+            6.701,
+            10.351
+          ]
+        },
+        "shell_sync_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "poll_thread_read_p95_ms": {
+          "median": 96.82,
+          "min": 86.912,
+          "max": 102.8,
+          "n": 3,
+          "values": [
+            102.8,
+            86.912,
+            96.82
+          ]
+        },
+        "poll_project_list_p95_ms": {
+          "median": 40.599,
+          "min": 34.833,
+          "max": 118.8,
+          "n": 3,
+          "values": [
+            34.833,
+            40.599,
+            118.8
+          ]
+        },
+        "poll_http_bounded_p95_ms": {
+          "median": 130.7,
+          "min": 125,
+          "max": 144.6,
+          "n": 3,
+          "values": [
+            130.7,
+            144.6,
+            125
+          ]
+        },
+        "session_mcp_p95_ms": {
+          "median": 92.389,
+          "min": 88.715,
+          "max": 115.7,
+          "n": 3,
+          "values": [
+            115.7,
+            92.389,
+            88.715
+          ]
+        },
+        "thread_events_per_s": {
+          "median": 0.527,
+          "min": 0.487,
+          "max": 0.54,
+          "n": 3,
+          "values": [
+            0.487,
+            0.54,
+            0.527
+          ]
+        },
+        "shell_events_per_s": {
+          "median": 41.43,
+          "min": 40.64,
+          "max": 43.91,
+          "n": 3,
+          "values": [
+            40.64,
+            41.43,
+            43.91
+          ]
+        },
+        "client_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "client_unfinished": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_pct": {
+          "median": 42.44,
+          "min": 42.423,
+          "max": 42.667,
+          "n": 3,
+          "values": [
+            42.423,
+            42.44,
+            42.667
+          ]
+        },
+        "main_user_pct": {
+          "median": 39.93,
+          "min": 39.82,
+          "max": 40.343,
+          "n": 3,
+          "values": [
+            39.93,
+            39.82,
+            40.343
+          ]
+        },
+        "main_sys_pct": {
+          "median": 2.493,
+          "min": 2.323,
+          "max": 2.62,
+          "n": 3,
+          "values": [
+            2.493,
+            2.62,
+            2.323
+          ]
+        },
+        "proc_cpu_pct": {
+          "median": 71.1,
+          "min": 70.337,
+          "max": 71.133,
+          "n": 3,
+          "values": [
+            71.133,
+            71.1,
+            70.337
+          ]
+        },
+        "workers_cpu_pct": {
+          "median": 21.46,
+          "min": 21.233,
+          "max": 21.513,
+          "n": 3,
+          "values": [
+            21.513,
+            21.46,
+            21.233
+          ]
+        },
+        "children_cpu_pct": {
+          "median": 21.324,
+          "min": 20.997,
+          "max": 21.549,
+          "n": 3,
+          "values": [
+            21.324,
+            21.549,
+            20.997
+          ]
+        },
+        "children_n": {
+          "median": 304,
+          "min": 304,
+          "max": 304,
+          "n": 3,
+          "values": [
+            304,
+            304,
+            304
+          ]
+        },
+        "elu": {
+          "median": 0.422,
+          "min": 0.42,
+          "max": 0.427,
+          "n": 3,
+          "values": [
+            0.42,
+            0.422,
+            0.427
+          ]
+        },
+        "elu_max": {
+          "median": 0.937,
+          "min": 0.926,
+          "max": 0.954,
+          "n": 3,
+          "values": [
+            0.937,
+            0.954,
+            0.926
+          ]
+        },
+        "eld_p50_ms": {
+          "median": 10.093,
+          "min": 10.093,
+          "max": 10.101,
+          "n": 3,
+          "values": [
+            10.101,
+            10.093,
+            10.093
+          ]
+        },
+        "eld_p99_ms": {
+          "median": 22.659,
+          "min": 22.643,
+          "max": 23.167,
+          "n": 3,
+          "values": [
+            23.167,
+            22.659,
+            22.643
+          ]
+        },
+        "eld_max_ms": {
+          "median": 108.3,
+          "min": 76.874,
+          "max": 108.9,
+          "n": 3,
+          "values": [
+            108.9,
+            108.3,
+            76.874
+          ]
+        },
+        "server_eld_max_ms": {
+          "median": 29,
+          "min": 27,
+          "max": 30,
+          "n": 3,
+          "values": [
+            30,
+            27,
+            29
+          ]
+        },
+        "gc_ms_per_s": {
+          "median": 11.27,
+          "min": 10.743,
+          "max": 11.659,
+          "n": 3,
+          "values": [
+            11.659,
+            11.27,
+            10.743
+          ]
+        },
+        "stall_share_40ms": {
+          "median": 4,
+          "min": 2.667,
+          "max": 5.351,
+          "n": 3,
+          "values": [
+            5.351,
+            4,
+            2.667
+          ]
+        },
+        "stall_share_100ms": {
+          "median": 0.333,
+          "min": 0,
+          "max": 0.334,
+          "n": 3,
+          "values": [
+            0.334,
+            0.333,
+            0
+          ]
+        },
+        "stall_share_500ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_1s_p95": {
+          "median": 98.975,
+          "min": 98.971,
+          "max": 98.994,
+          "n": 3,
+          "values": [
+            98.994,
+            98.971,
+            98.975
+          ]
+        },
+        "main_runq_wait_ms_per_s": {
+          "median": 0.044,
+          "min": 0.043,
+          "max": 0.071,
+          "n": 3,
+          "values": [
+            0.043,
+            0.044,
+            0.071
+          ]
+        },
+        "main_minflt_per_s": {
+          "median": 987.1,
+          "min": 958.1,
+          "max": 1027.6,
+          "n": 3,
+          "values": [
+            987.1,
+            1027.6,
+            958.1
+          ]
+        },
+        "main_vcs_per_s": {
+          "median": 336,
+          "min": 327.5,
+          "max": 336.6,
+          "n": 3,
+          "values": [
+            336.6,
+            336,
+            327.5
+          ]
+        },
+        "main_nvcs_per_s": {
+          "median": 1.301,
+          "min": 1.237,
+          "max": 1.515,
+          "n": 3,
+          "values": [
+            1.237,
+            1.301,
+            1.515
+          ]
+        },
+        "main_syscr_per_s": {
+          "median": 1765.2,
+          "min": 1736.5,
+          "max": 1827.5,
+          "n": 3,
+          "values": [
+            1736.5,
+            1765.2,
+            1827.5
+          ]
+        },
+        "main_syscw_per_s": {
+          "median": 1319.2,
+          "min": 1287.3,
+          "max": 1368.9,
+          "n": 3,
+          "values": [
+            1287.3,
+            1319.2,
+            1368.9
+          ]
+        },
+        "proc_syscr_per_s": {
+          "median": 11012.5,
+          "min": 10838.1,
+          "max": 11524.5,
+          "n": 3,
+          "values": [
+            10838.1,
+            11012.5,
+            11524.5
+          ]
+        },
+        "rss_peak_mib": {
+          "median": 1701.1,
+          "min": 1689.7,
+          "max": 1716.2,
+          "n": 3,
+          "values": [
+            1689.7,
+            1701.1,
+            1716.2
+          ]
+        },
+        "heap_peak_mib": {
+          "median": 1017.5,
+          "min": 972.7,
+          "max": 1028.3,
+          "n": 3,
+          "values": [
+            1017.5,
+            972.7,
+            1028.3
+          ]
+        },
+        "heap_floor_mib": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "wal_max_mib": {
+          "median": 42.03,
+          "min": 41.433,
+          "max": 43.433,
+          "n": 3,
+          "values": [
+            41.433,
+            43.433,
+            42.03
+          ]
+        },
+        "wal_median_mib": {
+          "median": 42.03,
+          "min": 41.433,
+          "max": 43.433,
+          "n": 3,
+          "values": [
+            41.433,
+            43.433,
+            42.03
+          ]
+        },
+        "reader_tx_avg_ms": {
+          "median": 8.318,
+          "min": 8.133,
+          "max": 8.443,
+          "n": 3,
+          "values": [
+            8.318,
+            8.443,
+            8.133
+          ]
+        },
+        "reader_tx_p95_ms": {
+          "median": 20.588,
+          "min": 20.147,
+          "max": 20.929,
+          "n": 3,
+          "values": [
+            20.588,
+            20.929,
+            20.147
+          ]
+        },
+        "reader_tx_wait_avg_ms": {
+          "median": 2.529,
+          "min": 2.462,
+          "max": 2.54,
+          "n": 3,
+          "values": [
+            2.462,
+            2.54,
+            2.529
+          ]
+        },
+        "reader_tx_wait_p95_ms": {
+          "median": 11.472,
+          "min": 11.247,
+          "max": 11.658,
+          "n": 3,
+          "values": [
+            11.247,
+            11.658,
+            11.472
+          ]
+        },
+        "reader_stmt_p95_ms": {
+          "median": 7.393,
+          "min": 7.311,
+          "max": 8.244,
+          "n": 3,
+          "values": [
+            7.393,
+            8.244,
+            7.311
+          ]
+        },
+        "writer_tx_avg_ms": {
+          "median": 25.148,
+          "min": 24.544,
+          "max": 26.101,
+          "n": 3,
+          "values": [
+            24.544,
+            26.101,
+            25.148
+          ]
+        },
+        "writer_tx_p95_ms": {
+          "median": 77.485,
+          "min": 76.747,
+          "max": 79.738,
+          "n": 3,
+          "values": [
+            77.485,
+            79.738,
+            76.747
+          ]
+        },
+        "writer_tx_wait_p95_ms": {
+          "median": 62.848,
+          "min": 59.924,
+          "max": 63.954,
+          "n": 3,
+          "values": [
+            59.924,
+            63.954,
+            62.848
+          ]
+        },
+        "reader_tx_per_s": {
+          "median": 103.6,
+          "min": 102.2,
+          "max": 109.8,
+          "n": 3,
+          "values": [
+            102.2,
+            103.6,
+            109.8
+          ]
+        },
+        "writer_tx_per_s": {
+          "median": 23.857,
+          "min": 23.827,
+          "max": 25.023,
+          "n": 3,
+          "values": [
+            23.857,
+            23.827,
+            25.023
+          ]
+        },
+        "reader_pool_occupancy": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reader_free_while_waiting_s": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "sql_time_ms_per_s": {
+          "median": 405.9,
+          "min": 386.4,
+          "max": 406.9,
+          "n": 3,
+          "values": [
+            386.4,
+            405.9,
+            406.9
+          ]
+        },
+        "get_thread_shell_p95_ms": {
+          "median": 24.558,
+          "min": 24.074,
+          "max": 24.646,
+          "n": 3,
+          "values": [
+            24.558,
+            24.646,
+            24.074
+          ]
+        },
+        "snapshot_window_p95_ms": {
+          "median": 75.439,
+          "min": 72.188,
+          "max": 76.628,
+          "n": 3,
+          "values": [
+            75.439,
+            72.188,
+            76.628
+          ]
+        },
+        "mcp_auth_p95_ms": {
+          "median": 6.038,
+          "min": 4.259,
+          "max": 10.549,
+          "n": 3,
+          "values": [
+            4.259,
+            10.549,
+            6.038
+          ]
+        },
+        "turn_start_p50_ms": {
+          "median": 202.3,
+          "min": 200.6,
+          "max": 209.9,
+          "n": 3,
+          "values": [
+            202.3,
+            209.9,
+            200.6
+          ]
+        },
+        "handle_run_update_p95_ms": {
+          "median": 46.928,
+          "min": 43.594,
+          "max": 48.056,
+          "n": 3,
+          "values": [
+            46.928,
+            48.056,
+            43.594
+          ]
+        },
+        "effect_queue_wait_p50_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "effect_queue_wait_p90_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "spans_in_window": {
+          "median": 574105,
+          "min": 567741,
+          "max": 605653,
+          "n": 3,
+          "values": [
+            567741,
+            574105,
+            605653
+          ]
+        },
+        "trace_dropped": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_commands_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_ms_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "shutdown_s": {
+          "median": 5.642,
+          "min": 4.966,
+          "max": 6.644,
+          "n": 3,
+          "values": [
+            6.644,
+            5.642,
+            4.966
+          ]
+        },
+        "buffer_full_warnings": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "n": 3,
+          "values": [
+            2,
+            2,
+            2
+          ]
+        },
+        "server_warn_lines": {
+          "median": 94,
+          "min": 93,
+          "max": 99,
+          "n": 3,
+          "values": [
+            99,
+            94,
+            93
+          ]
+        },
+        "server_error_lines": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "stream_resyncs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_busy_pct": {
+          "median": 6.542,
+          "min": 6.513,
+          "max": 6.57,
+          "n": 3,
+          "values": [
+            6.57,
+            6.513,
+            6.542
+          ]
+        },
+        "host_steal_pct": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_iowait_pct": {
+          "median": 0.055,
+          "min": 0.053,
+          "max": 0.056,
+          "n": 3,
+          "values": [
+            0.056,
+            0.055,
+            0.053
+          ]
+        },
+        "fork_effect_queue_wait_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "fork_run_effect_p95_ms": {
+          "median": 442.2,
+          "min": 429.8,
+          "max": 452.9,
+          "n": 3,
+          "values": [
+            442.2,
+            452.9,
+            429.8
+          ]
+        },
+        "fork_decode_projection_p95_ms": {
+          "median": 0.752,
+          "min": 0.733,
+          "max": 0.788,
+          "n": 3,
+          "values": [
+            0.788,
+            0.752,
+            0.733
+          ]
+        },
+        "fork_admission_changes": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "commit_lane_busy_share": {
+          "median": 0.259,
+          "min": 0.254,
+          "max": 0.262,
+          "n": 3,
+          "values": [
+            0.254,
+            0.259,
+            0.262
+          ]
+        }
+      }
+    },
+    "200": {
+      "attempts": [
+        {
+          "n": 1,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T06:44:34Z",
+          "cycle_s": 409.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 200,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.219,
+            "p95_ratio": 1.078,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 2,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T07:33:16Z",
+          "cycle_s": 409.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 200,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.219,
+            "p95_ratio": 1.078,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 3,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T08:21:50Z",
+          "cycle_s": 412.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 200,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.219,
+            "p95_ratio": 1.078,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        }
+      ],
+      "valid": 3,
+      "total": 3,
+      "saturated": false,
+      "agents_total": 200,
+      "metrics": {
+        "turns_completed": {
+          "median": 603,
+          "min": 601,
+          "max": 604,
+          "n": 3,
+          "values": [
+            601,
+            603,
+            604
+          ]
+        },
+        "agents_served": {
+          "median": 200,
+          "min": 200,
+          "max": 200,
+          "n": 3,
+          "values": [
+            200,
+            200,
+            200
+          ]
+        },
+        "turn_p50_ms": {
+          "median": 30992.1,
+          "min": 30777.4,
+          "max": 33250.7,
+          "n": 3,
+          "values": [
+            33250.7,
+            30992.1,
+            30777.4
+          ]
+        },
+        "turn_p95_ms": {
+          "median": 35133.2,
+          "min": 34276.6,
+          "max": 36392.7,
+          "n": 3,
+          "values": [
+            36392.7,
+            34276.6,
+            35133.2
+          ]
+        },
+        "dispatch_p50_ms": {
+          "median": 159.4,
+          "min": 154.6,
+          "max": 171.2,
+          "n": 3,
+          "values": [
+            171.2,
+            159.4,
+            154.6
+          ]
+        },
+        "dispatch_p95_ms": {
+          "median": 348.6,
+          "min": 334.7,
+          "max": 356.4,
+          "n": 3,
+          "values": [
+            356.4,
+            334.7,
+            348.6
+          ]
+        },
+        "first_item_p50_ms": {
+          "median": 8886.3,
+          "min": 8537.7,
+          "max": 9804.8,
+          "n": 3,
+          "values": [
+            9804.8,
+            8886.3,
+            8537.7
+          ]
+        },
+        "push_p95_ms": {
+          "median": 278,
+          "min": 258,
+          "max": 297,
+          "n": 3,
+          "values": [
+            278,
+            297,
+            258
+          ]
+        },
+        "switch_open_p50_ms": {
+          "median": 23.755,
+          "min": 22.6,
+          "max": 45.111,
+          "n": 3,
+          "values": [
+            45.111,
+            23.755,
+            22.6
+          ]
+        },
+        "switch_sync_p95_ms": {
+          "median": 3.689,
+          "min": 2.715,
+          "max": 22.827,
+          "n": 3,
+          "values": [
+            22.827,
+            2.715,
+            3.689
+          ]
+        },
+        "shell_sync_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "poll_thread_read_p95_ms": {
+          "median": 112.4,
+          "min": 104.2,
+          "max": 120.5,
+          "n": 3,
+          "values": [
+            120.5,
+            112.4,
+            104.2
+          ]
+        },
+        "poll_project_list_p95_ms": {
+          "median": 51.101,
+          "min": 31.941,
+          "max": 51.107,
+          "n": 3,
+          "values": [
+            51.101,
+            51.107,
+            31.941
+          ]
+        },
+        "poll_http_bounded_p95_ms": {
+          "median": 110.7,
+          "min": 95.883,
+          "max": 114.5,
+          "n": 3,
+          "values": [
+            110.7,
+            114.5,
+            95.883
+          ]
+        },
+        "session_mcp_p95_ms": {
+          "median": 91.47,
+          "min": 89.705,
+          "max": 106.5,
+          "n": 3,
+          "values": [
+            91.47,
+            89.705,
+            106.5
+          ]
+        },
+        "thread_events_per_s": {
+          "median": 1.447,
+          "min": 1.387,
+          "max": 1.46,
+          "n": 3,
+          "values": [
+            1.46,
+            1.447,
+            1.387
+          ]
+        },
+        "shell_events_per_s": {
+          "median": 52.36,
+          "min": 52.15,
+          "max": 52.61,
+          "n": 3,
+          "values": [
+            52.15,
+            52.36,
+            52.61
+          ]
+        },
+        "client_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "client_unfinished": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_pct": {
+          "median": 54.317,
+          "min": 53.437,
+          "max": 55.5,
+          "n": 3,
+          "values": [
+            55.5,
+            53.437,
+            54.317
+          ]
+        },
+        "main_user_pct": {
+          "median": 51.353,
+          "min": 50.397,
+          "max": 52.163,
+          "n": 3,
+          "values": [
+            52.163,
+            50.397,
+            51.353
+          ]
+        },
+        "main_sys_pct": {
+          "median": 3.04,
+          "min": 2.963,
+          "max": 3.337,
+          "n": 3,
+          "values": [
+            3.337,
+            3.04,
+            2.963
+          ]
+        },
+        "proc_cpu_pct": {
+          "median": 88.893,
+          "min": 88.573,
+          "max": 92.997,
+          "n": 3,
+          "values": [
+            92.997,
+            88.573,
+            88.893
+          ]
+        },
+        "workers_cpu_pct": {
+          "median": 26.47,
+          "min": 26.2,
+          "max": 28.417,
+          "n": 3,
+          "values": [
+            28.417,
+            26.47,
+            26.2
+          ]
+        },
+        "children_cpu_pct": {
+          "median": 30.709,
+          "min": 29.261,
+          "max": 31.86,
+          "n": 3,
+          "values": [
+            31.86,
+            30.709,
+            29.261
+          ]
+        },
+        "children_n": {
+          "median": 404,
+          "min": 404,
+          "max": 404,
+          "n": 3,
+          "values": [
+            404,
+            404,
+            404
+          ]
+        },
+        "elu": {
+          "median": 0.554,
+          "min": 0.532,
+          "max": 0.555,
+          "n": 3,
+          "values": [
+            0.554,
+            0.532,
+            0.555
+          ]
+        },
+        "elu_max": {
+          "median": 0.969,
+          "min": 0.968,
+          "max": 0.975,
+          "n": 3,
+          "values": [
+            0.969,
+            0.968,
+            0.975
+          ]
+        },
+        "eld_p50_ms": {
+          "median": 10.093,
+          "min": 10.093,
+          "max": 10.101,
+          "n": 3,
+          "values": [
+            10.101,
+            10.093,
+            10.093
+          ]
+        },
+        "eld_p99_ms": {
+          "median": 32.948,
+          "min": 30.949,
+          "max": 33.587,
+          "n": 3,
+          "values": [
+            33.587,
+            32.948,
+            30.949
+          ]
+        },
+        "eld_max_ms": {
+          "median": 146.9,
+          "min": 85.393,
+          "max": 176,
+          "n": 3,
+          "values": [
+            176,
+            146.9,
+            85.393
+          ]
+        },
+        "server_eld_max_ms": {
+          "median": 42,
+          "min": 34,
+          "max": 42,
+          "n": 3,
+          "values": [
+            42,
+            42,
+            34
+          ]
+        },
+        "gc_ms_per_s": {
+          "median": 14.808,
+          "min": 14.17,
+          "max": 15.6,
+          "n": 3,
+          "values": [
+            15.6,
+            14.808,
+            14.17
+          ]
+        },
+        "stall_share_40ms": {
+          "median": 51.171,
+          "min": 43.333,
+          "max": 62.333,
+          "n": 3,
+          "values": [
+            62.333,
+            51.171,
+            43.333
+          ]
+        },
+        "stall_share_100ms": {
+          "median": 0.333,
+          "min": 0,
+          "max": 0.669,
+          "n": 3,
+          "values": [
+            0.333,
+            0.669,
+            0
+          ]
+        },
+        "stall_share_500ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_1s_p95": {
+          "median": 99.016,
+          "min": 98.143,
+          "max": 99.078,
+          "n": 3,
+          "values": [
+            98.143,
+            99.016,
+            99.078
+          ]
+        },
+        "main_runq_wait_ms_per_s": {
+          "median": 0.075,
+          "min": 0.047,
+          "max": 0.09,
+          "n": 3,
+          "values": [
+            0.075,
+            0.09,
+            0.047
+          ]
+        },
+        "main_minflt_per_s": {
+          "median": 1230.1,
+          "min": 1140.3,
+          "max": 1233.7,
+          "n": 3,
+          "values": [
+            1140.3,
+            1230.1,
+            1233.7
+          ]
+        },
+        "main_vcs_per_s": {
+          "median": 366.1,
+          "min": 340.6,
+          "max": 374,
+          "n": 3,
+          "values": [
+            374,
+            366.1,
+            340.6
+          ]
+        },
+        "main_nvcs_per_s": {
+          "median": 1.689,
+          "min": 1.565,
+          "max": 1.742,
+          "n": 3,
+          "values": [
+            1.742,
+            1.689,
+            1.565
+          ]
+        },
+        "main_syscr_per_s": {
+          "median": 2222.4,
+          "min": 2134.3,
+          "max": 2252.9,
+          "n": 3,
+          "values": [
+            2252.9,
+            2222.4,
+            2134.3
+          ]
+        },
+        "main_syscw_per_s": {
+          "median": 1664.2,
+          "min": 1656.2,
+          "max": 1686.8,
+          "n": 3,
+          "values": [
+            1656.2,
+            1664.2,
+            1686.8
+          ]
+        },
+        "proc_syscr_per_s": {
+          "median": 14519.7,
+          "min": 14513.1,
+          "max": 14539.9,
+          "n": 3,
+          "values": [
+            14539.9,
+            14513.1,
+            14519.7
+          ]
+        },
+        "rss_peak_mib": {
+          "median": 1910.2,
+          "min": 1821.9,
+          "max": 1912.2,
+          "n": 3,
+          "values": [
+            1821.9,
+            1912.2,
+            1910.2
+          ]
+        },
+        "heap_peak_mib": {
+          "median": 1133.4,
+          "min": 1056.8,
+          "max": 1182.1,
+          "n": 3,
+          "values": [
+            1182.1,
+            1133.4,
+            1056.8
+          ]
+        },
+        "heap_floor_mib": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "wal_max_mib": {
+          "median": 41.841,
+          "min": 41.016,
+          "max": 42.462,
+          "n": 3,
+          "values": [
+            41.016,
+            42.462,
+            41.841
+          ]
+        },
+        "wal_median_mib": {
+          "median": 41.095,
+          "min": 40.942,
+          "max": 41.841,
+          "n": 3,
+          "values": [
+            40.942,
+            41.095,
+            41.841
+          ]
+        },
+        "reader_tx_avg_ms": {
+          "median": 8.46,
+          "min": 8.311,
+          "max": 8.797,
+          "n": 3,
+          "values": [
+            8.797,
+            8.46,
+            8.311
+          ]
+        },
+        "reader_tx_p95_ms": {
+          "median": 21.096,
+          "min": 20.362,
+          "max": 21.681,
+          "n": 3,
+          "values": [
+            21.681,
+            21.096,
+            20.362
+          ]
+        },
+        "reader_tx_wait_avg_ms": {
+          "median": 2.695,
+          "min": 2.503,
+          "max": 2.72,
+          "n": 3,
+          "values": [
+            2.72,
+            2.695,
+            2.503
+          ]
+        },
+        "reader_tx_wait_p95_ms": {
+          "median": 11.732,
+          "min": 11.138,
+          "max": 12.031,
+          "n": 3,
+          "values": [
+            12.031,
+            11.732,
+            11.138
+          ]
+        },
+        "reader_stmt_p95_ms": {
+          "median": 7.54,
+          "min": 7.064,
+          "max": 8.134,
+          "n": 3,
+          "values": [
+            8.134,
+            7.54,
+            7.064
+          ]
+        },
+        "writer_tx_avg_ms": {
+          "median": 25.369,
+          "min": 25.022,
+          "max": 27.059,
+          "n": 3,
+          "values": [
+            27.059,
+            25.022,
+            25.369
+          ]
+        },
+        "writer_tx_p95_ms": {
+          "median": 76.851,
+          "min": 75.055,
+          "max": 82.652,
+          "n": 3,
+          "values": [
+            82.652,
+            75.055,
+            76.851
+          ]
+        },
+        "writer_tx_wait_p95_ms": {
+          "median": 60.862,
+          "min": 58.55,
+          "max": 64.831,
+          "n": 3,
+          "values": [
+            64.831,
+            58.55,
+            60.862
+          ]
+        },
+        "reader_tx_per_s": {
+          "median": 134.1,
+          "min": 134,
+          "max": 134.9,
+          "n": 3,
+          "values": [
+            134,
+            134.1,
+            134.9
+          ]
+        },
+        "writer_tx_per_s": {
+          "median": 29.26,
+          "min": 29.17,
+          "max": 29.313,
+          "n": 3,
+          "values": [
+            29.26,
+            29.17,
+            29.313
+          ]
+        },
+        "reader_pool_occupancy": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reader_free_while_waiting_s": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "sql_time_ms_per_s": {
+          "median": 495.9,
+          "min": 493.7,
+          "max": 540.7,
+          "n": 3,
+          "values": [
+            540.7,
+            493.7,
+            495.9
+          ]
+        },
+        "get_thread_shell_p95_ms": {
+          "median": 25.886,
+          "min": 24.451,
+          "max": 26.714,
+          "n": 3,
+          "values": [
+            26.714,
+            25.886,
+            24.451
+          ]
+        },
+        "snapshot_window_p95_ms": {
+          "median": 66.247,
+          "min": 64.516,
+          "max": 76.878,
+          "n": 3,
+          "values": [
+            76.878,
+            66.247,
+            64.516
+          ]
+        },
+        "mcp_auth_p95_ms": {
+          "median": 10.074,
+          "min": 9.334,
+          "max": 11.624,
+          "n": 3,
+          "values": [
+            11.624,
+            10.074,
+            9.334
+          ]
+        },
+        "turn_start_p50_ms": {
+          "median": 202.3,
+          "min": 198,
+          "max": 210.9,
+          "n": 3,
+          "values": [
+            210.9,
+            198,
+            202.3
+          ]
+        },
+        "handle_run_update_p95_ms": {
+          "median": 51.257,
+          "min": 48.448,
+          "max": 52.914,
+          "n": 3,
+          "values": [
+            52.914,
+            51.257,
+            48.448
+          ]
+        },
+        "effect_queue_wait_p50_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "effect_queue_wait_p90_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "spans_in_window": {
+          "median": 750423,
+          "min": 749919,
+          "max": 756715,
+          "n": 3,
+          "values": [
+            749919,
+            750423,
+            756715
+          ]
+        },
+        "trace_dropped": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_commands_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_ms_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "shutdown_s": {
+          "median": 6.823,
+          "min": 6.471,
+          "max": 6.932,
+          "n": 3,
+          "values": [
+            6.932,
+            6.823,
+            6.471
+          ]
+        },
+        "buffer_full_warnings": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "n": 3,
+          "values": [
+            2,
+            2,
+            2
+          ]
+        },
+        "server_warn_lines": {
+          "median": 83,
+          "min": 83,
+          "max": 83,
+          "n": 3,
+          "values": [
+            83,
+            83,
+            83
+          ]
+        },
+        "server_error_lines": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "stream_resyncs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_busy_pct": {
+          "median": 8.473,
+          "min": 8.348,
+          "max": 8.872,
+          "n": 3,
+          "values": [
+            8.872,
+            8.473,
+            8.348
+          ]
+        },
+        "host_steal_pct": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_iowait_pct": {
+          "median": 0.064,
+          "min": 0.064,
+          "max": 0.065,
+          "n": 3,
+          "values": [
+            0.064,
+            0.064,
+            0.065
+          ]
+        },
+        "fork_effect_queue_wait_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "fork_run_effect_p95_ms": {
+          "median": 417.8,
+          "min": 414.6,
+          "max": 445.7,
+          "n": 3,
+          "values": [
+            445.7,
+            417.8,
+            414.6
+          ]
+        },
+        "fork_decode_projection_p95_ms": {
+          "median": 0.697,
+          "min": 0.693,
+          "max": 0.73,
+          "n": 3,
+          "values": [
+            0.73,
+            0.693,
+            0.697
+          ]
+        },
+        "fork_admission_changes": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "commit_lane_busy_share": {
+          "median": 0.315,
+          "min": 0.31,
+          "max": 0.331,
+          "n": 3,
+          "values": [
+            0.331,
+            0.31,
+            0.315
+          ]
+        }
+      }
+    },
+    "250": {
+      "attempts": [
+        {
+          "n": 1,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T06:51:32Z",
+          "cycle_s": 454.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 250,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.219,
+            "p95_ratio": 1.078,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 2,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T07:40:13Z",
+          "cycle_s": 448.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 250,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.219,
+            "p95_ratio": 1.078,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 3,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T08:28:50Z",
+          "cycle_s": 453.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 250,
+          "distribution": {
+            "test": "binomial",
+            "p50_ratio": 1.219,
+            "p95_ratio": 1.078,
+            "passed": true
+          },
+          "metric_reasons": {},
+          "stop_forced": false
+        }
+      ],
+      "valid": 3,
+      "total": 3,
+      "saturated": false,
+      "agents_total": 250,
+      "metrics": {
+        "turns_completed": {
+          "median": 686,
+          "min": 657,
+          "max": 748,
+          "n": 3,
+          "values": [
+            686,
+            748,
+            657
+          ]
+        },
+        "agents_served": {
+          "median": 250,
+          "min": 250,
+          "max": 250,
+          "n": 3,
+          "values": [
+            250,
+            250,
+            250
+          ]
+        },
+        "turn_p50_ms": {
+          "median": 42641.2,
+          "min": 40923.3,
+          "max": 44095.4,
+          "n": 3,
+          "values": [
+            42641.2,
+            40923.3,
+            44095.4
+          ]
+        },
+        "turn_p95_ms": {
+          "median": 46627.8,
+          "min": 46015.3,
+          "max": 49274.7,
+          "n": 3,
+          "values": [
+            46627.8,
+            46015.3,
+            49274.7
+          ]
+        },
+        "dispatch_p50_ms": {
+          "median": 181.7,
+          "min": 178.8,
+          "max": 182,
+          "n": 3,
+          "values": [
+            181.7,
+            182,
+            178.8
+          ]
+        },
+        "dispatch_p95_ms": {
+          "median": 331.5,
+          "min": 330.7,
+          "max": 338.2,
+          "n": 3,
+          "values": [
+            331.5,
+            338.2,
+            330.7
+          ]
+        },
+        "first_item_p50_ms": {
+          "median": 12078.4,
+          "min": 11305.3,
+          "max": 12384.5,
+          "n": 3,
+          "values": [
+            12078.4,
+            11305.3,
+            12384.5
+          ]
+        },
+        "push_p95_ms": {
+          "median": 285,
+          "min": 263,
+          "max": 290,
+          "n": 3,
+          "values": [
+            290,
+            285,
+            263
+          ]
+        },
+        "switch_open_p50_ms": {
+          "median": 33.735,
+          "min": 27.506,
+          "max": 34.633,
+          "n": 3,
+          "values": [
+            34.633,
+            27.506,
+            33.735
+          ]
+        },
+        "switch_sync_p95_ms": {
+          "median": 23.918,
+          "min": 14.908,
+          "max": 24.283,
+          "n": 3,
+          "values": [
+            24.283,
+            14.908,
+            23.918
+          ]
+        },
+        "shell_sync_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "poll_thread_read_p95_ms": {
+          "median": 139.5,
+          "min": 130,
+          "max": 162.7,
+          "n": 3,
+          "values": [
+            162.7,
+            130,
+            139.5
+          ]
+        },
+        "poll_project_list_p95_ms": {
+          "median": 50.48,
+          "min": 46.285,
+          "max": 57.413,
+          "n": 3,
+          "values": [
+            57.413,
+            50.48,
+            46.285
+          ]
+        },
+        "poll_http_bounded_p95_ms": {
+          "median": 104.3,
+          "min": 100.5,
+          "max": 111.5,
+          "n": 3,
+          "values": [
+            111.5,
+            100.5,
+            104.3
+          ]
+        },
+        "session_mcp_p95_ms": {
+          "median": 149.7,
+          "min": 130.6,
+          "max": 169.6,
+          "n": 3,
+          "values": [
+            130.6,
+            149.7,
+            169.6
+          ]
+        },
+        "thread_events_per_s": {
+          "median": 1.273,
+          "min": 1.157,
+          "max": 1.38,
+          "n": 3,
+          "values": [
+            1.38,
+            1.273,
+            1.157
+          ]
+        },
+        "shell_events_per_s": {
+          "median": 58.62,
+          "min": 57.64,
+          "max": 60.31,
+          "n": 3,
+          "values": [
+            58.62,
+            60.31,
+            57.64
+          ]
+        },
+        "client_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "client_unfinished": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_pct": {
+          "median": 63.9,
+          "min": 63.403,
+          "max": 64.663,
+          "n": 3,
+          "values": [
+            63.9,
+            63.403,
+            64.663
+          ]
+        },
+        "main_user_pct": {
+          "median": 60.573,
+          "min": 60.027,
+          "max": 61.003,
+          "n": 3,
+          "values": [
+            60.573,
+            60.027,
+            61.003
+          ]
+        },
+        "main_sys_pct": {
+          "median": 3.377,
+          "min": 3.327,
+          "max": 3.66,
+          "n": 3,
+          "values": [
+            3.327,
+            3.377,
+            3.66
+          ]
+        },
+        "proc_cpu_pct": {
+          "median": 103.3,
+          "min": 103,
+          "max": 104.2,
+          "n": 3,
+          "values": [
+            103.3,
+            103,
+            104.2
+          ]
+        },
+        "workers_cpu_pct": {
+          "median": 30.043,
+          "min": 29.68,
+          "max": 31.003,
+          "n": 3,
+          "values": [
+            29.68,
+            30.043,
+            31.003
+          ]
+        },
+        "children_cpu_pct": {
+          "median": 38.806,
+          "min": 37.438,
+          "max": 39.569,
+          "n": 3,
+          "values": [
+            38.806,
+            37.438,
+            39.569
+          ]
+        },
+        "children_n": {
+          "median": 504,
+          "min": 504,
+          "max": 504,
+          "n": 3,
+          "values": [
+            504,
+            504,
+            504
+          ]
+        },
+        "elu": {
+          "median": 0.602,
+          "min": 0.597,
+          "max": 0.608,
+          "n": 3,
+          "values": [
+            0.602,
+            0.597,
+            0.608
+          ]
+        },
+        "elu_max": {
+          "median": 0.973,
+          "min": 0.972,
+          "max": 0.975,
+          "n": 3,
+          "values": [
+            0.975,
+            0.973,
+            0.972
+          ]
+        },
+        "eld_p50_ms": {
+          "median": 10.101,
+          "min": 10.101,
+          "max": 10.101,
+          "n": 3,
+          "values": [
+            10.101,
+            10.101,
+            10.101
+          ]
+        },
+        "eld_p99_ms": {
+          "median": 50.856,
+          "min": 50.004,
+          "max": 55.017,
+          "n": 3,
+          "values": [
+            50.856,
+            55.017,
+            50.004
+          ]
+        },
+        "eld_max_ms": {
+          "median": 188.7,
+          "min": 145,
+          "max": 203.8,
+          "n": 3,
+          "values": [
+            145,
+            203.8,
+            188.7
+          ]
+        },
+        "server_eld_max_ms": {
+          "median": 51,
+          "min": 48,
+          "max": 77,
+          "n": 3,
+          "values": [
+            48,
+            51,
+            77
+          ]
+        },
+        "gc_ms_per_s": {
+          "median": 17.64,
+          "min": 14.73,
+          "max": 17.745,
+          "n": 3,
+          "values": [
+            17.745,
+            17.64,
+            14.73
+          ]
+        },
+        "stall_share_40ms": {
+          "median": 90.301,
+          "min": 89.632,
+          "max": 90.301,
+          "n": 3,
+          "values": [
+            90.301,
+            90.301,
+            89.632
+          ]
+        },
+        "stall_share_100ms": {
+          "median": 1.003,
+          "min": 0.334,
+          "max": 1.338,
+          "n": 3,
+          "values": [
+            0.334,
+            1.338,
+            1.003
+          ]
+        },
+        "stall_share_500ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "main_busy_1s_p95": {
+          "median": 99.048,
+          "min": 99.031,
+          "max": 99.056,
+          "n": 3,
+          "values": [
+            99.031,
+            99.048,
+            99.056
+          ]
+        },
+        "main_runq_wait_ms_per_s": {
+          "median": 0.083,
+          "min": 0.057,
+          "max": 0.102,
+          "n": 3,
+          "values": [
+            0.057,
+            0.083,
+            0.102
+          ]
+        },
+        "main_minflt_per_s": {
+          "median": 1310.4,
+          "min": 1291.4,
+          "max": 1436.3,
+          "n": 3,
+          "values": [
+            1310.4,
+            1436.3,
+            1291.4
+          ]
+        },
+        "main_vcs_per_s": {
+          "median": 371.3,
+          "min": 365.7,
+          "max": 371.3,
+          "n": 3,
+          "values": [
+            371.3,
+            365.7,
+            371.3
+          ]
+        },
+        "main_nvcs_per_s": {
+          "median": 2.027,
+          "min": 1.829,
+          "max": 2.06,
+          "n": 3,
+          "values": [
+            1.829,
+            2.027,
+            2.06
+          ]
+        },
+        "main_syscr_per_s": {
+          "median": 2494.8,
+          "min": 2384,
+          "max": 2526.4,
+          "n": 3,
+          "values": [
+            2494.8,
+            2526.4,
+            2384
+          ]
+        },
+        "main_syscw_per_s": {
+          "median": 1852.3,
+          "min": 1816.1,
+          "max": 1893.4,
+          "n": 3,
+          "values": [
+            1852.3,
+            1893.4,
+            1816.1
+          ]
+        },
+        "proc_syscr_per_s": {
+          "median": 16828.1,
+          "min": 16448.1,
+          "max": 17112.4,
+          "n": 3,
+          "values": [
+            16828.1,
+            17112.4,
+            16448.1
+          ]
+        },
+        "rss_peak_mib": {
+          "median": 2053.9,
+          "min": 2028.2,
+          "max": 2161.4,
+          "n": 3,
+          "values": [
+            2028.2,
+            2161.4,
+            2053.9
+          ]
+        },
+        "heap_peak_mib": {
+          "median": 1198,
+          "min": 1133.2,
+          "max": 1284.4,
+          "n": 3,
+          "values": [
+            1284.4,
+            1198,
+            1133.2
+          ]
+        },
+        "heap_floor_mib": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "wal_max_mib": {
+          "median": 49.059,
+          "min": 48.199,
+          "max": 52.383,
+          "n": 3,
+          "values": [
+            48.199,
+            49.059,
+            52.383
+          ]
+        },
+        "wal_median_mib": {
+          "median": 49.059,
+          "min": 48.199,
+          "max": 52.383,
+          "n": 3,
+          "values": [
+            48.199,
+            49.059,
+            52.383
+          ]
+        },
+        "reader_tx_avg_ms": {
+          "median": 9.067,
+          "min": 8.95,
+          "max": 9.298,
+          "n": 3,
+          "values": [
+            9.067,
+            8.95,
+            9.298
+          ]
+        },
+        "reader_tx_p95_ms": {
+          "median": 22.128,
+          "min": 21.782,
+          "max": 22.624,
+          "n": 3,
+          "values": [
+            22.128,
+            21.782,
+            22.624
+          ]
+        },
+        "reader_tx_wait_avg_ms": {
+          "median": 2.886,
+          "min": 2.849,
+          "max": 2.907,
+          "n": 3,
+          "values": [
+            2.849,
+            2.886,
+            2.907
+          ]
+        },
+        "reader_tx_wait_p95_ms": {
+          "median": 12.243,
+          "min": 12.219,
+          "max": 12.473,
+          "n": 3,
+          "values": [
+            12.219,
+            12.243,
+            12.473
+          ]
+        },
+        "reader_stmt_p95_ms": {
+          "median": 7.971,
+          "min": 7.724,
+          "max": 8.184,
+          "n": 3,
+          "values": [
+            7.724,
+            8.184,
+            7.971
+          ]
+        },
+        "writer_tx_avg_ms": {
+          "median": 28.875,
+          "min": 27.752,
+          "max": 29.719,
+          "n": 3,
+          "values": [
+            27.752,
+            28.875,
+            29.719
+          ]
+        },
+        "writer_tx_p95_ms": {
+          "median": 88.444,
+          "min": 84.898,
+          "max": 89.426,
+          "n": 3,
+          "values": [
+            84.898,
+            88.444,
+            89.426
+          ]
+        },
+        "writer_tx_wait_p95_ms": {
+          "median": 70.57,
+          "min": 67.802,
+          "max": 71.759,
+          "n": 3,
+          "values": [
+            67.802,
+            71.759,
+            70.57
+          ]
+        },
+        "reader_tx_per_s": {
+          "median": 149.9,
+          "min": 147.1,
+          "max": 154.2,
+          "n": 3,
+          "values": [
+            149.9,
+            154.2,
+            147.1
+          ]
+        },
+        "writer_tx_per_s": {
+          "median": 32.83,
+          "min": 32.107,
+          "max": 33.207,
+          "n": 3,
+          "values": [
+            32.83,
+            33.207,
+            32.107
+          ]
+        },
+        "reader_pool_occupancy": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "reader_free_while_waiting_s": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "sql_time_ms_per_s": {
+          "median": 613.6,
+          "min": 610.4,
+          "max": 633.5,
+          "n": 3,
+          "values": [
+            610.4,
+            633.5,
+            613.6
+          ]
+        },
+        "get_thread_shell_p95_ms": {
+          "median": 27.519,
+          "min": 26.586,
+          "max": 28.336,
+          "n": 3,
+          "values": [
+            27.519,
+            26.586,
+            28.336
+          ]
+        },
+        "snapshot_window_p95_ms": {
+          "median": 71.681,
+          "min": 65.465,
+          "max": 74.721,
+          "n": 3,
+          "values": [
+            71.681,
+            65.465,
+            74.721
+          ]
+        },
+        "mcp_auth_p95_ms": {
+          "median": 10.304,
+          "min": 10.128,
+          "max": 11.791,
+          "n": 3,
+          "values": [
+            11.791,
+            10.128,
+            10.304
+          ]
+        },
+        "turn_start_p50_ms": {
+          "median": 219.6,
+          "min": 209.2,
+          "max": 225.2,
+          "n": 3,
+          "values": [
+            219.6,
+            209.2,
+            225.2
+          ]
+        },
+        "handle_run_update_p95_ms": {
+          "median": 61.49,
+          "min": 57.821,
+          "max": 63.843,
+          "n": 3,
+          "values": [
+            57.821,
+            63.843,
+            61.49
+          ]
+        },
+        "effect_queue_wait_p50_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "effect_queue_wait_p90_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "spans_in_window": {
+          "median": 842444,
+          "min": 826584,
+          "max": 862851,
+          "n": 3,
+          "values": [
+            842444,
+            862851,
+            826584
+          ]
+        },
+        "trace_dropped": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_commands_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "git_ms_per_turn": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "shutdown_s": {
+          "median": 8.642,
+          "min": 8.551,
+          "max": 9.562,
+          "n": 3,
+          "values": [
+            8.551,
+            8.642,
+            9.562
+          ]
+        },
+        "buffer_full_warnings": {
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "n": 3,
+          "values": [
+            2,
+            2,
+            2
+          ]
+        },
+        "server_warn_lines": {
+          "median": 103,
+          "min": 103,
+          "max": 106,
+          "n": 3,
+          "values": [
+            103,
+            103,
+            106
+          ]
+        },
+        "server_error_lines": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "stream_resyncs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_busy_pct": {
+          "median": 9.913,
+          "min": 9.799,
+          "max": 10.146,
+          "n": 3,
+          "values": [
+            9.913,
+            9.799,
+            10.146
+          ]
+        },
+        "host_steal_pct": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_iowait_pct": {
+          "median": 0.069,
+          "min": 0.068,
+          "max": 0.078,
+          "n": 3,
+          "values": [
+            0.078,
+            0.069,
+            0.068
+          ]
+        },
+        "fork_effect_queue_wait_p95_ms": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "fork_run_effect_p95_ms": {
+          "median": 541.5,
+          "min": 471.3,
+          "max": 565.1,
+          "n": 3,
+          "values": [
+            541.5,
+            471.3,
+            565.1
+          ]
+        },
+        "fork_decode_projection_p95_ms": {
+          "median": 0.72,
+          "min": 0.711,
+          "max": 0.734,
+          "n": 3,
+          "values": [
+            0.72,
+            0.711,
+            0.734
+          ]
+        },
+        "fork_admission_changes": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "commit_lane_busy_share": {
+          "median": 0.385,
+          "min": 0.385,
+          "max": 0.385,
+          "n": 3,
+          "values": [
+            0.385,
+            0.385,
+            0.385
+          ]
+        }
+      }
+    },
+    "1e": {
+      "attempts": [
+        {
+          "n": 1,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T06:59:14Z",
+          "cycle_s": 376.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 1,
+          "distribution": null,
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 2,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T07:47:50Z",
+          "cycle_s": 376.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 1,
+          "distribution": null,
+          "metric_reasons": {},
+          "stop_forced": false
+        },
+        {
+          "n": 3,
+          "valid": true,
+          "problems": [],
+          "started_at": "2026-12-16T08:36:32Z",
+          "cycle_s": 376.1,
+          "contaminated": false,
+          "maintenance_in_window": 0,
+          "saturated": false,
+          "saturated_by": [],
+          "agents_total": 1,
+          "distribution": null,
+          "metric_reasons": {},
+          "stop_forced": false
+        }
+      ],
+      "valid": 3,
+      "total": 3,
+      "saturated": false,
+      "agents_total": 1,
+      "metrics": {
+        "turn_p50_ms": {
+          "median": 7020.6,
+          "min": 7016,
+          "max": 7022.7,
+          "n": 3,
+          "values": [
+            7022.7,
+            7020.6,
+            7016
+          ]
+        },
+        "dispatch_p50_ms": {
+          "median": 33.453,
+          "min": 32.582,
+          "max": 33.514,
+          "n": 3,
+          "values": [
+            33.514,
+            33.453,
+            32.582
+          ]
+        },
+        "dispatch_p95_ms": {
+          "median": 36.345,
+          "min": 35.768,
+          "max": 36.354,
+          "n": 3,
+          "values": [
+            35.768,
+            36.354,
+            36.345
+          ]
+        },
+        "first_item_p50_ms": {
+          "median": 1754.1,
+          "min": 1750,
+          "max": 1778.9,
+          "n": 3,
+          "values": [
+            1754.1,
+            1778.9,
+            1750
+          ]
+        },
+        "client_errors": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "client_unfinished": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "proc_cpu_pct": {
+          "median": 5.727,
+          "min": 5.633,
+          "max": 5.903,
+          "n": 3,
+          "values": [
+            5.633,
+            5.903,
+            5.727
+          ]
+        },
+        "rss_peak_mib": {
+          "median": 607,
+          "min": 605.8,
+          "max": 608.2,
+          "n": 3,
+          "values": [
+            608.2,
+            605.8,
+            607
+          ]
+        },
+        "heap_peak_mib": {
+          "median": 174.7,
+          "min": 161.2,
+          "max": 185.4,
+          "n": 3,
+          "values": [
+            185.4,
+            174.7,
+            161.2
+          ]
+        },
+        "heap_floor_mib": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "n": 0,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        "wal_max_mib": {
+          "median": 3.513,
+          "min": 3.513,
+          "max": 39.48,
+          "n": 3,
+          "values": [
+            39.48,
+            3.513,
+            3.513
+          ]
+        },
+        "get_thread_shell_p95_ms": {
+          "median": 5.246,
+          "min": 5.057,
+          "max": 5.331,
+          "n": 3,
+          "values": [
+            5.057,
+            5.331,
+            5.246
+          ]
+        },
+        "shutdown_s": {
+          "median": 1.666,
+          "min": 1.307,
+          "max": 1.805,
+          "n": 3,
+          "values": [
+            1.666,
+            1.805,
+            1.307
+          ]
+        },
+        "host_busy_pct": {
+          "median": 0.773,
+          "min": 0.725,
+          "max": 0.776,
+          "n": 3,
+          "values": [
+            0.725,
+            0.776,
+            0.773
+          ]
+        },
+        "host_steal_pct": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 3,
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        "host_iowait_pct": {
+          "median": 0.004,
+          "min": 0.002,
+          "max": 0.004,
+          "n": 3,
+          "values": [
+            0.002,
+            0.004,
+            0.004
+          ]
+        }
+      }
+    }
+  },
+  "extras": {
+    "fixture": {
+      "metrics": {
+        "accept_first_ms": {
+          "median": 1324,
+          "min": 1305,
+          "max": 1347,
+          "n": 3,
+          "values": [
+            1347,
+            1324,
+            1305
+          ]
+        },
+        "accept_warm_ms": {
+          "median": 1300,
+          "min": 1296,
+          "max": 1319,
+          "n": 3,
+          "values": [
+            1319,
+            1300,
+            1296
+          ]
+        },
+        "cpu_per_session_pct": {
+          "median": 0.333,
+          "min": 0.333,
+          "max": 0.333,
+          "n": 1,
+          "values": [
+            0.333
+          ]
+        },
+        "db_ready_first_ms": {
+          "median": 52245,
+          "min": 52073,
+          "max": 52405,
+          "n": 3,
+          "values": [
+            52245,
+            52073,
+            52405
+          ]
+        },
+        "db_ready_warm_ms": {
+          "median": 1646,
+          "min": 1641,
+          "max": 1647,
+          "n": 3,
+          "values": [
+            1646,
+            1647,
+            1641
+          ]
+        },
+        "first_boot_migrations_ms": {
+          "median": 50257,
+          "min": 50257,
+          "max": 50257,
+          "n": 1,
+          "values": [
+            50257
+          ]
+        },
+        "first_turn_after_start_ms": {
+          "median": 7474,
+          "min": 7474,
+          "max": 7474,
+          "n": 1,
+          "values": [
+            7474
+          ]
+        },
+        "listening_first_ms": {
+          "median": 52627,
+          "min": 52416,
+          "max": 52828,
+          "n": 3,
+          "values": [
+            52627,
+            52416,
+            52828
+          ]
+        },
+        "listening_warm_ms": {
+          "median": 1903,
+          "min": 1888,
+          "max": 1928,
+          "n": 3,
+          "values": [
+            1928,
+            1888,
+            1903
+          ]
+        },
+        "migration_extra_disk_mib": {
+          "median": 461.5,
+          "min": 461.5,
+          "max": 461.5,
+          "n": 1,
+          "values": [
+            461.5
+          ]
+        },
+        "snapshot_full_get_bytes": {
+          "median": 506945615,
+          "min": 506945615,
+          "max": 506945615,
+          "n": 1,
+          "values": [
+            506945615
+          ]
+        },
+        "snapshot_full_get_ms": {
+          "median": 16536.6,
+          "min": 16536.6,
+          "max": 16536.6,
+          "n": 1,
+          "values": [
+            16536.6
+          ]
+        }
+      }
+    },
+    "empty": {
+      "metrics": {
+        "accept_first_ms": {
+          "median": 1323,
+          "min": 1302,
+          "max": 1366,
+          "n": 3,
+          "values": [
+            1323,
+            1302,
+            1366
+          ]
+        },
+        "accept_warm_ms": {
+          "median": 1306,
+          "min": 1285,
+          "max": 1327,
+          "n": 3,
+          "values": [
+            1285,
+            1327,
+            1306
+          ]
+        },
+        "db_ready_first_ms": {
+          "median": 1833,
+          "min": 1831,
+          "max": 1934,
+          "n": 3,
+          "values": [
+            1833,
+            1831,
+            1934
+          ]
+        },
+        "db_ready_warm_ms": {
+          "median": 1553,
+          "min": 1552,
+          "max": 1554,
+          "n": 3,
+          "values": [
+            1553,
+            1554,
+            1552
+          ]
+        },
+        "listening_first_ms": {
+          "median": 2273,
+          "min": 2256,
+          "max": 2337,
+          "n": 3,
+          "values": [
+            2256,
+            2273,
+            2337
+          ]
+        },
+        "listening_warm_ms": {
+          "median": 1834,
+          "min": 1813,
+          "max": 1854,
+          "n": 3,
+          "values": [
+            1813,
+            1854,
+            1834
+          ]
+        }
+      }
+    },
+    "migration": {
+      "per_migration": [
+        {
+          "id": 77,
+          "s": 0.018
+        },
+        {
+          "id": 78,
+          "s": 0.062
+        },
+        {
+          "id": 79,
+          "s": 0.158
+        },
+        {
+          "id": 80,
+          "s": 0.005
+        },
+        {
+          "id": 81,
+          "s": 14.609
+        },
+        {
+          "id": 82,
+          "s": 11.368
+        },
+        {
+          "id": 83,
+          "s": 3.853
+        },
+        {
+          "id": 84,
+          "s": 0.092
+        },
+        {
+          "id": 85,
+          "s": 0.402
+        },
+        {
+          "id": 86,
+          "s": 2.096
+        },
+        {
+          "id": 87,
+          "s": 0.006
+        },
+        {
+          "id": 88,
+          "s": 4.331
+        },
+        {
+          "id": 89,
+          "s": 0.085
+        },
+        {
+          "id": 90,
+          "s": 0.009
+        },
+        {
+          "id": 91,
+          "s": 0.004
+        },
+        {
+          "id": 92,
+          "s": 2.065
+        },
+        {
+          "id": 93,
+          "s": 0.159
+        },
+        {
+          "id": 94,
+          "s": 4
+        },
+        {
+          "id": 95,
+          "s": 3.261
+        },
+        {
+          "id": 96,
+          "s": 0.01
+        },
+        {
+          "id": 97,
+          "s": 0.003
+        },
+        {
+          "id": 98,
+          "s": 0.059
+        },
+        {
+          "id": 99,
+          "s": 1.716
+        },
+        {
+          "id": 100,
+          "s": 0.638
+        },
+        {
+          "id": 101,
+          "s": 0.578
+        },
+        {
+          "id": 102,
+          "s": 0.1
+        },
+        {
+          "id": 103,
+          "s": 0.004
+        },
+        {
+          "id": 104,
+          "s": 0.004
+        },
+        {
+          "id": 105,
+          "s": 0.003
+        },
+        {
+          "id": 106,
+          "s": 0.01
+        },
+        {
+          "id": 107,
+          "s": 0.52
+        },
+        {
+          "id": 108,
+          "s": 0.003
+        },
+        {
+          "id": 109,
+          "s": 0.004
+        },
+        {
+          "id": 110,
+          "s": 0.008
+        }
+      ]
+    },
+    "weekly": null
+  },
+  "host_guard": {
+    "contaminated": false,
+    "host_busy_pct_max": 22.42,
+    "host_steal_pct_max": 0,
+    "host_iowait_pct_max": 0.933,
+    "foreign_pct_mean_max": 0.689,
+    "thermal_limit_min": null
+  },
+  "status": "complete",
+  "status_reason": null,
+  "compaction_schedule": "scheduled",
+  "pipeline": {
+    "generated_at": "2026-12-16T08:47:34Z",
+    "run_id": null,
+    "lease": 1,
+    "exporter_version": "1.0.0",
+    "exporter_files_sha256": "1da6fadf777b0bf7f119708f8acf185b2d52fe4a94923b71a882e084ab2bbf3a",
+    "runner_version": "t3cp-runner/1.0.0",
+    "runner_files_sha256": "62b57b8593d2961932bc1ef6d4f8591ce5ecd8aa7095ec42f45b6b95e47fda14"
+  }
+}
